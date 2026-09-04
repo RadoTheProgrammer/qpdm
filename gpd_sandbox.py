@@ -9,5 +9,5 @@ fig, ax = plt.subplots()
 world.plot(ax=ax)
 country.plot(ax=ax, color="red", alpha=0.5)
 
-world.to_
+
 plt.show()
