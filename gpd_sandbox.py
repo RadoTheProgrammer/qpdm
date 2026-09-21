@@ -3,12 +3,13 @@ import matplotlib.pyplot as plt
 from shapely.geometry import Point
 
 world = gpd.read_file("custom.geo.json")
-country = world[world["name"] == "Russia"]
+country = world[world["name_fr"] == "Iran"]
 
 
 fig, ax = plt.subplots()
 
 world.plot(ax=ax)
+country.plot(ax=ax, color="red", alpha=0.5)
 # Save the extent before country.plot, which may autoscale the axes.
 xlim = ax.get_xlim()
 ylim = ax.get_ylim()
@@ -44,8 +45,18 @@ def on_mouse_move(event):
 		ax.set_aspect("equal", adjustable="box")
 	fig.canvas.draw_idle()
 
+print(type(country)) # 
+for name in world["name_fr"]:
+	country = world[world["name_fr"] == name]
+	world.plot(ax=ax)
+	country.plot(ax=ax, color="red", alpha=0.5)
+	ax.set_aspect("equal", adjustable="box")
+	fig.savefig(f"carte/{name}.png", dpi=300, bbox_inches="tight")
+	pass
 
 fig.canvas.mpl_connect("motion_notify_event", on_mouse_move)
 
-
+ax.axis("off")
+ax.set_aspect("equal", adjustable="box")
+fig.savefig("world44.png", dpi=300, bbox_inches="tight")
 plt.show()

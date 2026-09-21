@@ -1,197 +1,197 @@
-﻿Pays,Autres,Votre,Capitale
-France,97,100
-Espagne,95,100
-Canada,94,100
-États-Unis,94,100
-Italie,94,100
-Russie,94,100,Moscou
-Allemagne,93,100
-Chine,93,100
-Portugal,93,100
-Brésil,92,100
-Australie,91,100
-Maroc,91,100
-Mexique,91,100
-Royaume-Uni,91,100
-Japon,90,100
-Suisse,89,100
-Algérie,89,0
-Belgique,89,0
-Inde,88,100
-Argentine,87,100
-Afrique du Sud,85,100
-Égypte,84,100
-Suède,84,100
-Irlande,84,0
-Turquie,83,100
-Norvège,82,0
-Grèce,81,0
-Tunisie,81,0
-Corée du Nord,80,100
-Corée du Sud,80,100
-Finlande,80,100
-Madagascar,80,100
-République Démocratique du Congo,80,100
-Ukraine,80,100
-Chili,80,0
-Pays-Bas,80,0
-Pologne,80,0
-République du Congo,79,100
-Danemark,77,100
-Islande,76,0
-Autriche,72,100
-Arabie Saoudite,71,0
-Pérou,71,0
-Cuba,70,100
-Iran,70,100
-Lituanie,70,100
-Colombie,70,0
-Luxembourg,70,0
-Nouvelle-Zélande,70,0
-Roumanie,70,0
-Mongolie,69,0
-Croatie,68,0
-Estonie,67,100
-Irak,66,0
-Israël,66,0
-Lettonie,65,100
-Uruguay,65,100
-Indonésie,65,0
-Hongrie,64,100
-Mali,64,0
-Thaïlande,64,0
-Pakistan,63,100
-Sénégal,63,100
-Niger,62,100
-Biélorussie,62,0
-Bolivie,62,0
-Libye,62,0
-Venezuela,61,100
-Albanie,61,0
-Viêt Nam,61,0
-Équateur,60,100
-République Tchèque,60,0
-Afghanistan,59,100
-Paraguay,59,0
-Slovaquie,59,0
-Kazakhstan,57,0
-Bulgarie,56,0
-Soudan,55,100
-Slovénie,55,0
-Côte d'Ivoire,54,100
-Nigeria,54,100
-Syrie,54,100
-Guinée,52,100
-Serbie,52,100
-Chypre,52,0
-Éthiopie,52,0
-Liban,51,0
-Panama,51,0
-Somalie,51,0
-Cameroun,50,100
-Malte,50,0
-Monaco,50,0
-Qatar,49,100
-Yémen,49,0
-Andorre,48,0
-Émirats Arabes Unis,48,0
-Haïti,48,0
-Laos,48,0
-Philippines,48,0
-Kenya,47,100
-Ouzbékistan,47,100
-Cambodge,47,0
-Macédoine du Nord,47,0
-Népal,47,0
-Vatican,47,0
-Bosnie-Herzégovine,46,100
-Costa Rica,46,0
-Mauritanie,46,0
-Jordanie,45,0
-Moldavie,45,0
-Monténégro,45,0
-Zimbabwe,45,0
-Sri Lanka,44,100
-Arménie,44,0
-Jamaïque,44,0
-Malaisie,44,0
-Angola,43,0
-Kosovo,43,0
-République Dominicaine,43,0
-Togo,43,0
-Tchad,41,100
-Turkménistan,41,100
-Oman,41,0
-Tanzanie,41,0
-Guatemala,40,0
-Guyana,40,0
-Taïwan,40,0
-Bangladesh,39,0
-Cap-Vert,39,0
-Géorgie,39,0
-Honduras,39,0
-Bénin,38,0
-Papouasie-Nouvelle-Guinée,37,100
-Birmanie,37,0
-Namibie,37,0
-Suriname,37,0
-Zambie,37,0
-Ghana,36,0
-Mozambique,35,100
-Soudan du Sud,35,100
-Burkina Faso,35,0
-Gabon,35,0
-Nicaragua,35,0
-Rwanda,35,0
-Azerbaïdjan,34,0
-Liechtenstein,34,0
-Saint-Marin,33,0
-Singapour,33,0
-Érythrée,32,0
-Bahamas,31,0
-Fidji,31,0
-République Centrafricaine,31,0
-Salvador,31,0
-Maurice,30,100
-Guinée Équatoriale,30,0
-Ouganda,30,0
-Belize,29,0
-Bhoutan,29,0
-Botswana,29,0
-Koweït,29,0
-Comores,28,0
-Djibouti,28,0
-Guinée-Bissau,28,0
-Lesotho,28,0
-Maldives,28,0
-Tadjikistan,28,0
-Kirghizistan,27,0
-Liberia,27,0
-Seychelles,27,0
-Gambie,25,0
-Sierra Leone,23,0
-Burundi,22,0
-Dominique,22,0
-Malawi,22,0
-Eswatini,21,0
-Bahreïn,20,0
-Barbade,20,0
-Sainte-Lucie,20,0
-États Fédérés de Micronésie,18,0
-Trinité-et-Tobago,18,0
-Brunei,17,0
-Grenade,17,0
-Îles Marshall,17,0
-Saint-Vincent-et-les-Grenadines,17,0
-Tonga,17,0
-Îles Salomon,16,0
-Tuvalu,16,0
-Vanuatu,16,0
-Antigua-et-Barbuda,15,0
-Samoa,15,0
-Sao Tomé-et-Principe,15,0
-Saint-Christophe- et-Niévès,14,0
-Timor Oriental,14,0
-Kiribati,13,0
-Palaos,13,0
-Nauru,12,0
+Pays,Autres,Votre,Capitale,Drapeau
+France,97,100,Paris,France.png
+Espagne,95,100,Madrid,Espagne.png
+Canada,94,100,Ottawa,Canada.png
+États-Unis,94,100,Washington,États-Unis.png
+Italie,94,100,Rome,Italie.png
+Russie,94,100,Moscou,Russie.png
+Allemagne,93,100,Berlin,Allemagne.png
+Chine,93,100,Pékin,Chine.png
+Portugal,93,100,Lisbonne,Portugal.png
+Brésil,92,100,Brasilia,Brésil.png
+Australie,91,100,Canberra,Australie.png
+Maroc,91,100,Rabat,Maroc.png
+Mexique,91,100,Mexico,Mexique.png
+Royaume-Uni,91,100,Londres,Royaume-Uni.png
+Japon,90,100,Tokyo,Japon.png
+Suisse,89,100,Berne,Suisse.png
+Algérie,89,0,Alger,Algérie.png
+Belgique,89,0,Bruxelles,Belgique.png
+Inde,88,100,New Delhi,Inde.png
+Argentine,87,100,Buenos Aires,Argentine.png
+Afrique du Sud,85,100,Pretoria,Afrique_du_Sud.png
+Égypte,84,100,Le Caire,Égypte.png
+Suède,84,100,Stockholm,Suède.png
+Irlande,84,0,Dublin,Irlande.png
+Turquie,83,100,Ankara,Turquie.png
+Norvège,82,0,Oslo,Norvège.png
+Grèce,81,100,Athènes,Grèce.png
+Tunisie,81,0,Tunis,Tunisie.png
+Corée du Nord,80,100,Pyongyang,Corée_du_Nord.png
+Corée du Sud,80,100,Séoul,Corée_du_Sud.png
+Finlande,80,100,Helsinki,Finlande.png
+Madagascar,80,100,Antananarivo,Madagascar.png
+République Démocratique du Congo,80,100,Kinshasa,république_démocratique_du_Congo.png
+Ukraine,80,100,Kyiv,Ukraine.png
+Chili,80,0,Santiago,Chili.png
+Pays-Bas,80,0,Amsterdam,Pays-Bas.png
+Pologne,80,0,Varsovie,Pologne.png
+République du Congo,79,100,Brazzaville,république_du_Congo.png
+Danemark,77,100,Copenhague,Danemark.png
+Islande,76,0,Reykjavik,Islande.png
+Autriche,72,100,Vienne,Autriche.png
+Arabie Saoudite,71,0,Riyad,Arabie_saoudite.png
+Pérou,71,0,Lima,Pérou.png
+Cuba,70,100,La Havane,Cuba.png
+Iran,70,100,Téhéran,Iran.png
+Lituanie,70,100,Vilnius,Lituanie.png
+Colombie,70,0,Bogota,Colombie.png
+Luxembourg,70,0,Luxembourg,Luxembourg.png
+Nouvelle-Zélande,70,0,Wellington,Nouvelle-Zélande.png
+Roumanie,70,0,Bucarest,Roumanie.png
+Mongolie,69,0,Oulan-Bator,Mongolie.png
+Croatie,68,0,Zagreb,Croatie.png
+Estonie,67,100,Tallinn,Estonie.png
+Irak,66,0,Bagdad,Irak.png
+Israël,66,0,Jérusalem,Israël.png
+Lettonie,65,100,Riga,Lettonie.png
+Uruguay,65,100,Montevideo,Uruguay.png
+Indonésie,65,0,Jakarta,Indonésie.png
+Hongrie,64,100,Budapest,Hongrie.png
+Mali,64,0,Bamako,Mali.png
+Thaïlande,64,0,Bangkok,Thaïlande.png
+Pakistan,63,100,Islamabad,Pakistan.png
+Sénégal,63,100,Dakar,Sénégal.png
+Niger,62,100,Niamey,Niger.png
+Biélorussie,62,0,Minsk,Biélorussie.png
+Bolivie,62,0,Sucre,Bolivie.png
+Libye,62,0,Tripoli,Libye.png
+Venezuela,61,100,Caracas,Venezuela.png
+Albanie,61,0,Tirana,Albanie.png
+Viêt Nam,61,0,Hanoï,Viêt_Nam.png
+Équateur,60,100,Quito,Équateur.png
+République Tchèque,60,0,Prague,Tchéquie.png
+Afghanistan,59,100,Kaboul,Afghanistan.png
+Paraguay,59,0,Asuncion,Paraguay.png
+Slovaquie,59,0,Bratislava,Slovaquie.png
+Kazakhstan,57,0,Astana,Kazakhstan.png
+Bulgarie,56,0,Sofia,Bulgarie.png
+Soudan,55,100,Khartoum,Soudan.png
+Slovénie,55,0,Ljubljana,Slovénie.png
+Côte d'Ivoire,54,100,Yamoussoukro,Côte_dIvoire.png
+Nigeria,54,100,Abuja,Nigeria.png
+Syrie,54,100,Damas,Syrie.png
+Guinée,52,100,Conakry,Guinée.png
+Serbie,52,100,Belgrade,Serbie.png
+Chypre,52,0,Nicosie,Chypre.png
+Éthiopie,52,0,Addis-Abeba,Éthiopie.png
+Liban,51,0,Beyrouth,Liban.png
+Panama,51,0,Panama,Panama.png
+Somalie,51,0,Mogadiscio,Somalie.png
+Cameroun,50,100,Yaoundé,Cameroun.png
+Malte,50,0,La Valette,Malte.png
+Monaco,50,0,Monaco,Monaco.png
+Qatar,49,100,Doha,Qatar.png
+Yémen,49,0,Sanaa,Yémen.png
+Andorre,48,0,Andorre-la-Vieille,Andorre.png
+Émirats Arabes Unis,48,0,Abou Dabi,Émirats_arabes_unis.png
+Haïti,48,0,Port-au-Prince,Haïti.png
+Laos,48,0,Vientiane,Laos.png
+Philippines,48,0,Manille,Philippines.png
+Kenya,47,100,Nairobi,Kenya.png
+Ouzbékistan,47,100,Tachkent,Ouzbékistan.png
+Cambodge,47,0,Phnom Penh,Cambodge.png
+Macédoine du Nord,47,0,Skopje,Macédoine_du_Nord.png
+Népal,47,0,Katmandou,Népal.png
+Vatican,47,0,Cité du Vatican,Vatican.png
+Bosnie-Herzégovine,46,100,Sarajevo,Bosnie-Herzégovine.png
+Costa Rica,46,0,San José,Costa_Rica.png
+Mauritanie,46,0,Nouakchott,Mauritanie.png
+Jordanie,45,0,Amman,Jordanie.png
+Moldavie,45,0,Chișinău,Moldavie.png
+Monténégro,45,0,Podgorica,Monténégro.png
+Zimbabwe,45,0,Harare,Zimbabwe.png
+Sri Lanka,44,100,Sri Jayawardenepura Kotte,Sri_Lanka.png
+Arménie,44,0,Erevan,Arménie.png
+Jamaïque,44,0,Kingston,Jamaïque.png
+Malaisie,44,0,Kuala Lumpur,Malaisie.png
+Angola,43,0,Luanda,Angola.png
+Kosovo,43,0,Pristina,Kosovo.png
+République Dominicaine,43,0,Saint-Domingue,République_dominicaine.png
+Togo,43,0,Lomé,Togo.png
+Tchad,41,100,N'Djamena,Tchad.png
+Turkménistan,41,100,Achgabat,Turkménistan.png
+Oman,41,0,Mascate,Oman.png
+Tanzanie,41,0,Dodoma,Tanzanie.png
+Guatemala,40,0,Guatemala,Guatemala.png
+Guyana,40,0,Georgetown,Guyana.png
+Taïwan,40,0,Taipei,Taïwan.png
+Bangladesh,39,0,Dhaka,Bangladesh.png
+Cap-Vert,39,0,Praia,Cap-Vert.png
+Géorgie,39,0,Tbilissi,Géorgie.png
+Honduras,39,0,Tegucigalpa,Honduras.png
+Bénin,38,0,Porto-Novo,Bénin.png
+Papouasie-Nouvelle-Guinée,37,100,Port Moresby,Papouasie-Nouvelle-Guinée.png
+Birmanie,37,0,Naypyidaw,Birmanie.png
+Namibie,37,0,Windhoek,Namibie.png
+Suriname,37,0,Paramaribo,Suriname.png
+Zambie,37,0,Lusaka,Zambie.png
+Ghana,36,0,Accra,Ghana.png
+Mozambique,35,100,Maputo,Mozambique.png
+Soudan du Sud,35,100,Djouba,Soudan_du_Sud.png
+Burkina Faso,35,0,Ouagadougou,Burkina_Faso.png
+Gabon,35,0,Libreville,Gabon.png
+Nicaragua,35,0,Managua,Nicaragua.png
+Rwanda,35,0,Kigali,Rwanda.png
+Azerbaïdjan,34,0,Bakou,Azerbaïdjan.png
+Liechtenstein,34,0,Vaduz,Liechtenstein.png
+Saint-Marin,33,0,Saint-Marin,Saint-Marin.png
+Singapour,33,0,Singapour,Singapour.png
+Érythrée,32,0,Asmara,Érythrée.png
+Bahamas,31,0,Nassau,Bahamas.png
+Fidji,31,0,Suva,Fidji.png
+République Centrafricaine,31,0,Bangui,République_centrafricaine.png
+Salvador,31,0,San Salvador,Salvador.png
+Maurice,30,100,Port-Louis,Maurice.png
+Guinée Équatoriale,30,0,Malabo,Guinée_équatoriale.png
+Ouganda,30,0,Kampala,Ouganda.png
+Belize,29,0,Belmopan,Belize.png
+Bhoutan,29,0,Thimphou,Bhoutan.png
+Botswana,29,0,Gaborone,Botswana.png
+Koweït,29,0,Koweït,Koweït.png
+Comores,28,0,Moroni,Comores.png
+Djibouti,28,0,Djibouti,Djibouti.png
+Guinée-Bissau,28,0,Bissau,Guinée-Bissau.png
+Lesotho,28,0,Maseru,Lesotho.png
+Maldives,28,0,Malé,Maldives.png
+Tadjikistan,28,0,Douchanbé,Tadjikistan.png
+Kirghizistan,27,0,Bichkek,Kirghizistan.png
+Liberia,27,0,Monrovia,Liberia.png
+Seychelles,27,0,Victoria,Seychelles.png
+Gambie,25,0,Banjul,Gambie.png
+Sierra Leone,23,0,Freetown,Sierra_Leone.png
+Burundi,22,0,Gitega,Burundi.png
+Dominique,22,0,Roseau,Dominique.png
+Malawi,22,0,Lilongwe,Malawi.png
+Eswatini,21,0,Mbabane,Eswatini.png
+Bahreïn,20,0,Manama,Bahreïn.png
+Barbade,20,0,Bridgetown,Barbade.png
+Sainte-Lucie,20,0,Castries,Sainte-Lucie.png
+États Fédérés de Micronésie,18,0,Palikir,États_fédérés_de_Micronésie.png
+Trinité-et-Tobago,18,0,Port-d'Espagne,Trinité-et-Tobago.png
+Brunei,17,0,Bandar Seri Begawan,Brunei.png
+Grenade,17,0,Saint-Georges,Grenade.png
+Îles Marshall,17,0,Majuro,Îles_Marshall.png
+Saint-Vincent-et-les-Grenadines,17,0,Kingstown,Saint-Vincent-et-les-Grenadines.png
+Tonga,17,0,Nuku'alofa,Tonga.png
+Îles Salomon,16,0,Honiara,Salomon.png
+Tuvalu,16,0,Funafuti,Tuvalu.png
+Vanuatu,16,0,Port-Vila,Vanuatu.png
+Antigua-et-Barbuda,15,0,St. John's,Antigua-et-Barbuda.png
+Samoa,15,0,Apia,Samoa.png
+Sao Tomé-et-Principe,15,0,São Tomé,Sao_Tomé-et-Principe.png
+Saint-Christophe- et-Niévès,14,0,Basseterre,Saint-Christophe-et-Niévès.png
+Timor Oriental,14,0,Dili,Timor_oriental.png
+Kiribati,13,0,Tarawa-Sud,Kiribati.png
+Palaos,13,0,Ngerulmud,Palaos.png
+Nauru,12,0,Yaren,Nauru.png
