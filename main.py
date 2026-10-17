@@ -107,6 +107,39 @@ def enable_map_navigation(fig, ax, on_click=None):
 	fig.canvas.mpl_connect("button_release_event", on_release)
 	fig.canvas.mpl_connect("scroll_event", on_scroll)
 
+def show_figure(fig, close_is_expected=None):
+	closed_by_user = False
+
+	def on_close(_event):
+		nonlocal closed_by_user
+		if _event.canvas is fig.canvas and (
+			close_is_expected is None or not close_is_expected()
+		):
+			closed_by_user = True
+
+	fig.canvas.mpl_connect("close_event", on_close)
+	plt.show()
+	if closed_by_user:
+		raise KeyboardInterrupt("Matplotlib window closed by user")
+
+def zoom_to_country(ax, country):
+	geometries = [
+		geometry
+		for geometry in country.geometry
+		if geometry is not None and not geometry.is_empty
+	]
+	if not geometries:
+		raise ValueError("Cannot zoom to an empty country geometry.")
+
+	geometry = max(geometries, key=lambda item: item.area)
+	if geometry.geom_type == "MultiPolygon":
+		geometry = max(geometry.geoms, key=lambda item: item.area)
+
+	min_x, min_y, max_x, max_y = geometry.bounds
+	padding = max(max_x - min_x, max_y - min_y) * 0.1
+	ax.set_xlim(min_x - padding, max_x + padding)
+	ax.set_ylim(min_y - padding, max_y + padding)
+
 def confirm_rating(rating):
     out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
     if out:
@@ -137,6 +170,7 @@ with deck:
 
                 country.plot(ax=ax, color="red", alpha=0.5)
                 ax.set_aspect("equal", adjustable="box")
+                zoom_to_country(ax, country)
                 enable_map_navigation(fig, ax)
                 plt.show()
 
@@ -144,7 +178,7 @@ with deck:
                 answer = input("Réponse : ")
 
                 if answer==pays:
-                    input("Correct!")
+                    print("Correct!")
                     ratings(confirm_rating(rrsr.RATING_GOOD))
                     
                 else:
@@ -152,18 +186,7 @@ with deck:
                     ratings(confirm_rating(rrsr.RATING_AGAIN))
                     
                     user_country = world[world["name_fr"] == answer]
-                    if user_country.empty:
-                        input()
-                    else:
-                        fig, ax = plt.subplots()
-                        world.plot(ax=ax)
-                        user_country.plot(ax=ax, color="blue", alpha=0.5)
-                        country.plot(ax=ax, color="red", alpha=0.5)
-                        ax.set_aspect("equal", adjustable="box")
-                        enable_map_navigation(fig, ax)
-                        plt.show()
-                        plt.close(fig)
-                    pass
+
 
             elif mode=="P2": # nom -> place sur la carte
                 print(f"Où se trouve {pays} ?")
@@ -192,13 +215,15 @@ with deck:
                     ratings(confirm_rating(rrsr.RATING_GOOD))
                 else:
                     print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+                    
                     fig, ax = plt.subplots()
                     world.plot(ax=ax)
                     country.plot(ax=ax, color="red", alpha=0.5)
                     ax.set_aspect("equal", adjustable="box")
+                    zoom_to_country(ax, country)
                     enable_map_navigation(fig, ax)
                     plt.show()
+                    ratings(confirm_rating(rrsr.RATING_GOOD))
                 plt.close(fig)
 
                 answer = input("Réponse : ")
@@ -223,7 +248,7 @@ with deck:
                 fig, ax = plt.subplots()
                 ax.imshow(image)
                 ax.axis("off")
-                plt.show()
+                show_figure(fig)
                 r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
                 ratings(r)
 
