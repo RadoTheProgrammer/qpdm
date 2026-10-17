@@ -107,20 +107,6 @@ def enable_map_navigation(fig, ax, on_click=None):
 	fig.canvas.mpl_connect("button_release_event", on_release)
 	fig.canvas.mpl_connect("scroll_event", on_scroll)
 
-def show_figure(fig, close_is_expected=None):
-	closed_by_user = False
-
-	def on_close(_event):
-		nonlocal closed_by_user
-		if _event.canvas is fig.canvas and (
-			close_is_expected is None or not close_is_expected()
-		):
-			closed_by_user = True
-
-	fig.canvas.mpl_connect("close_event", on_close)
-	plt.show()
-	if closed_by_user:
-		raise KeyboardInterrupt("Matplotlib window closed by user")
 
 def zoom_to_country(ax, country):
 	geometries = [
@@ -147,128 +133,129 @@ def confirm_rating(rating):
     else:
          return rating
 
-with deck:
-    while True:
-        card = deck.pick()
-        if isinstance(card, rrsr.Wait):
-            input(f"Wait for {card.duration} until {card.until}")
-        elif card is rrsr.FINISHED:
-            print("Finished!")
-            break
-        else:
-            assert isinstance(card, pd.Series)
-            card_name:str = card.name # type: ignore
-            pays,mode = card_name.split("_")
-            ratings = deck.rate(card)
-            if mode=="P1": # place sur la carte -> nom
-                print("Quel est le nom de ce pays ?")
 
+while True:
+    card = deck.pick()
+    if isinstance(card, rrsr.Wait):
+        input(f"Wait for {card.duration} until {card.until}")
+    elif card is rrsr.FINISHED:
+        print("Finished!")
+        break
+    else:
+        assert isinstance(card, pd.Series)
+        card_name:str = card.name # type: ignore
+        pays,mode = card_name.split("_")
+        ratings = deck.rate(card)
+        if mode=="P1": # place sur la carte -> nom
+            print("Quel est le nom de ce pays ?")
+
+            fig, ax = plt.subplots()
+
+            world.plot(ax=ax)
+            country = world[world["name_fr"] == pays]
+
+            country.plot(ax=ax, color="red", alpha=0.5)
+            ax.set_aspect("equal", adjustable="box")
+            zoom_to_country(ax, country)
+            enable_map_navigation(fig, ax)
+            plt.show()
+
+            
+            answer = input("Réponse : ")
+
+            if answer==pays:
+                print("Correct!")
+                ratings(confirm_rating(rrsr.RATING_GOOD))
+                
+            else:
+                print(f"Incorrect! La bonne réponse est {pays}.")
+                ratings(confirm_rating(rrsr.RATING_AGAIN))
+                
+                user_country = world[world["name_fr"] == answer]
+
+
+        elif mode=="P2": # nom -> place sur la carte
+            print(f"Où se trouve {pays} ?")
+            country = world[world["name_fr"] == pays]
+
+
+            fig, ax = plt.subplots()
+
+            world.plot(ax=ax)
+            country = world[world["name_fr"] == pays]
+            ax.set_aspect("equal", adjustable="box")
+            hovered = pd.DataFrame()
+
+            def select_country(event):
+                global hovered
+                point = Point(event.xdata, event.ydata)
+                hovered = world[world.geometry.contains(point)]
+                if not hovered.empty:
+                    plt.close(fig)
+
+            enable_map_navigation(fig, ax, select_country)
+            plt.show()
+            plt.close(fig)
+            if hovered["name_fr"].iloc[0] == pays:
+                print("Correct!")
+                ratings(confirm_rating(rrsr.RATING_GOOD))
+            else:
+                print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
+                
                 fig, ax = plt.subplots()
-
                 world.plot(ax=ax)
-                country = world[world["name_fr"] == pays]
-
-                country.plot(ax=ax, color="red", alpha=0.5)
+                country.plot(ax=ax, color="red", alpha=0.5, aspect=None)
                 ax.set_aspect("equal", adjustable="box")
                 zoom_to_country(ax, country)
                 enable_map_navigation(fig, ax)
                 plt.show()
+                ratings(confirm_rating(rrsr.RATING_AGAIN))
+            plt.close(fig)
 
-                
-                answer = input("Réponse : ")
-
-                if answer==pays:
-                    print("Correct!")
+            #answer = input("Réponse : ")
+        elif mode=="D1": # drapeau -> nom
+            print("Nom de ce pays?")
+            file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
+            image = Image.open(file)
+            fig, ax = plt.subplots()
+            ax.imshow(image)
+            ax.axis("off")
+            plt.show()
+            answer = input()
+            if answer == pays:
+                    print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                    
-                else:
-                    print(f"Incorrect! La bonne réponse est {pays}.")
+            else:
+                    print(f"Incorrect: {pays}")
                     ratings(confirm_rating(rrsr.RATING_AGAIN))
-                    
-                    user_country = world[world["name_fr"] == answer]
+        elif mode=="D2": # nom -> drapeau
+            input(f"Drapeau de {pays}?")
+            file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
+            image = Image.open(file)
+            fig, ax = plt.subplots()
+            ax.imshow(image)
+            ax.axis("off")
+            plt.show()
+            r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
+            ratings(int(r))
 
-
-            elif mode=="P2": # nom -> place sur la carte
-                print(f"Où se trouve {pays} ?")
-                country = world[world["name_fr"] == pays]
-
-
-                fig, ax = plt.subplots()
-
-                world.plot(ax=ax)
-                country = world[world["name_fr"] == pays]
-                ax.set_aspect("equal", adjustable="box")
-                hovered = pd.DataFrame()
-
-                def select_country(event):
-                    global hovered
-                    point = Point(event.xdata, event.ydata)
-                    hovered = world[world.geometry.contains(point)]
-                    if not hovered.empty:
-                        plt.close(fig)
-
-                enable_map_navigation(fig, ax, select_country)
-                plt.show()
-                plt.close(fig)
-                if hovered["name_fr"].iloc[0] == pays:
-                    print("Correct!")
+        elif mode=="C1": # capitale -> nom
+            capitale = df.at[pays,"Capitale"]
+            answer = input(f"Pays avec comme capitale {capitale}?")
+            if answer == pays:
+                    print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                else:
-                    print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
-                    
-                    fig, ax = plt.subplots()
-                    world.plot(ax=ax)
-                    country.plot(ax=ax, color="red", alpha=0.5)
-                    ax.set_aspect("equal", adjustable="box")
-                    zoom_to_country(ax, country)
-                    enable_map_navigation(fig, ax)
-                    plt.show()
+            else:
+                    print(f"Incorrect: {pays}")
+                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+
+        elif mode=="C2": # nom -> capitale
+            capitale = df.at[pays,"Capitale"]
+            answer = input(f"Capitale de {pays}?")
+            if answer == capitale:
+                    print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                plt.close(fig)
-
-                answer = input("Réponse : ")
-            elif mode=="D1": # drapeau -> nom
-                print("Nom de ce pays?")
-                file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
-                image = Image.open(file)
-                fig, ax = plt.subplots()
-                ax.imshow(image)
-                ax.axis("off")
-                plt.show()
-                answer = input()
-                if answer == pays:
-                     print("Correct")
-                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                else:
-                     print(f"Incorrect: {pays}")
-                     ratings(confirm_rating(rrsr.RATING_AGAIN))
-            elif mode=="D2": # nom -> drapeau
-                input("Drapeau de {pays}?")
-                image = Image.open(file)
-                fig, ax = plt.subplots()
-                ax.imshow(image)
-                ax.axis("off")
-                show_figure(fig)
-                r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
-                ratings(r)
-
-            elif mode=="C1": # capitale -> nom
-                capitale = df.at[pays,"Capitale"]
-                answer = input("Pays avec comme capitale {capitale}?")
-                if answer == pays:
-                     print("Correct")
-                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                else:
-                     print(f"Incorrect: {pays}")
-                     ratings(confirm_rating(rrsr.RATING_AGAIN))
-
-            elif mode=="C2": # nom -> capitale
-                capitale = df.at[pays,"Capitale"]
-                answer = input("Capitale de {pays}?")
-                if answer == capitale:
-                     print("Correct")
-                     ratings(confirm_rating(rrsr.RATING_GOOD))
-                else:
-                     print(f"Incorrect: {capitale}")
-                     ratings(confirm_rating(rrsr.RATING_AGAIN))
-        pass
+            else:
+                    print(f"Incorrect: {capitale}")
+                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+    pass

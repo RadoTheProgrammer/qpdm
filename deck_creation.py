@@ -12,15 +12,15 @@ df2 = df.iloc[np.argsort(keys)]
 deck = rrsr.Deck("data")
 
 cards2 = []
-with deck:
-    for pays in df2["Pays"]:
-        for mode in ["P1", "D1", "C1"]:
-            deck.add(f"{pays}_{mode}")
 
-    cards2 = []
-    for pays in df2["Pays"]:
-        cards2.extend([f"{mode}2_{pays}" for mode in ("P","D","C")])
-    np.random.shuffle(cards2)
+for pays in df2["Pays"]:
+    for mode in ["P2", "D2", "C2"]:
+        deck.add(f"{pays}_{mode}")
 
-    for card in cards2:
-        deck.add(card)
+cards2 = []
+for pays in df2["Pays"]:
+    cards2.extend([f"{mode}1_{pays}" for mode in ("P","D","C")])
+np.random.shuffle(cards2)
+
+for card in cards2:
+    deck.add(card)
