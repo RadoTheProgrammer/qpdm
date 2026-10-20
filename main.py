@@ -133,6 +133,7 @@ def confirm_rating(rating):
     else:
          return rating
 
+print(deck.reviewing)
 
 while True:
     card = deck.pick()
