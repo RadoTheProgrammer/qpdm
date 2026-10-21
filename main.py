@@ -126,8 +126,8 @@ def zoom_to_country(ax, country):
 	ax.set_xlim(min_x - padding, max_x + padding)
 	ax.set_ylim(min_y - padding, max_y + padding)
 
-def confirm_rating(rating):
-    out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
+def confirm_rating(rating,ratings):
+    out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
     if out:
          return int(out)
     else:
@@ -169,11 +169,11 @@ while True:
 
             if answer==pays:
                 print("Correct!")
-                ratings(confirm_rating(rrsr.RATING_GOOD))
+                ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
                 
             else:
                 print(f"Incorrect! La bonne réponse est {pays}.")
-                ratings(confirm_rating(rrsr.RATING_AGAIN))
+                ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
                 
                 user_country = world[world["name_fr"] == answer]
 
@@ -202,7 +202,7 @@ while True:
             plt.close(fig)
             if hovered["name_fr"].iloc[0] == pays:
                 print("Correct!")
-                ratings(confirm_rating(rrsr.RATING_GOOD))
+                ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
             else:
                 print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
                 
@@ -213,7 +213,7 @@ while True:
                 zoom_to_country(ax, country)
                 enable_map_navigation(fig, ax)
                 plt.show()
-                ratings(confirm_rating(rrsr.RATING_AGAIN))
+                ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
             plt.close(fig)
 
             #answer = input("Réponse : ")
@@ -228,10 +228,10 @@ while True:
             answer = input()
             if answer == pays:
                     print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD))
+                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
             else:
                     print(f"Incorrect: {pays}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
         elif mode=="D2": # nom -> drapeau
             input(f"Drapeau de {pays}?")
             file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
@@ -240,7 +240,7 @@ while True:
             ax.imshow(image)
             ax.axis("off")
             plt.show()
-            r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)")
+            r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
             ratings(int(r))
 
         elif mode=="C1": # capitale -> nom
@@ -248,18 +248,18 @@ while True:
             answer = input(f"Pays avec comme capitale {capitale}?")
             if answer == pays:
                     print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD))
+                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
             else:
                     print(f"Incorrect: {pays}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
 
         elif mode=="C2": # nom -> capitale
             capitale = df.at[pays,"Capitale"]
             answer = input(f"Capitale de {pays}?")
             if answer == capitale:
                     print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD))
+                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
             else:
                     print(f"Incorrect: {capitale}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN))
+                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
     pass
