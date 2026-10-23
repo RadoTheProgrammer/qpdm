@@ -1,11 +1,12 @@
 import rrsr
 import pandas as pd
 import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
 import geopandas as gpd
 import random
 from shapely.geometry import Point
 from PIL import Image
-N_CHOIX_DRAPEAUX = 30
+N_CHOIX_DRAPEAUX = 4
 deck = rrsr.Deck("data")
 world = gpd.read_file("custom.geo.json")
 
@@ -258,9 +259,13 @@ while True:
                     choice_ax.axis("off")
 
                 selected = {"country": ""}
+                answered = {"incorrect": False}
 
                 def select_flag(event):
                     global rating
+                    if answered["incorrect"]:
+                        plt.close(fig)
+                        return
                     if event.inaxes in choice_axes:
                         index = choice_axes.index(event.inaxes)
                         selected["country"] = choices[index]
@@ -271,8 +276,20 @@ while True:
                     else:
                         print(f"Incorrect: {pays}")
                         rating = rrsr.RATING_AGAIN
-                        
-                        plt.close(fig)
+                        correct_ax = choice_axes[choices.index(pays)]
+                        correct_ax.set_title(f"{choices.index(pays) + 1} ✓ Correct")
+                        correct_ax.add_patch(Rectangle(
+                            (0, 0), 1, 1,
+                            transform=correct_ax.transAxes,
+                            fill=False,
+                            edgecolor="lime",
+                            linewidth=5,
+                            zorder=10,
+                            clip_on=False,
+                        ))
+                        answered["incorrect"] = True
+                        fig.canvas.draw_idle()
+                        print("Le drapeau correct est encadré en vert. Clique pour continuer.")
 
                 fig.canvas.mpl_connect("button_press_event", select_flag)
                 plt.show()
