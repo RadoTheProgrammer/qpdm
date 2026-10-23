@@ -6,7 +6,7 @@ import geopandas as gpd
 import random
 from shapely.geometry import Point
 from PIL import Image
-N_CHOIX_DRAPEAUX = 4
+N_CHOIX_DRAPEAUX = 16
 deck = rrsr.Deck("data")
 world = gpd.read_file("custom.geo.json")
 
@@ -161,7 +161,7 @@ while True:
         card_name:str = card.name # type: ignore
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-
+        mode = "D2"
 
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
@@ -249,8 +249,16 @@ while True:
             if N_CHOIX_DRAPEAUX:
                 print(f"Choisis le drapeau de {pays} :")
                 choices = random_flag_choices(pays)
-                fig, axes = plt.subplots(1, len(choices), figsize=(3 * len(choices), 3))
-                choice_axes = [axes] if len(choices) == 1 else list(axes)
+                columns = min(5, len(choices))
+                rows = (len(choices) + columns - 1) // columns
+                fig, axes = plt.subplots(
+                    rows, columns,
+                    figsize=(3 * columns, 2.7 * rows),
+                    squeeze=False,
+                )
+                choice_axes = list(axes.flat[:len(choices)])
+                for unused_ax in axes.flat[len(choices):]:
+                    unused_ax.axis("off")
 
                 for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
                     file = f"drapeaux2/{df.at[country, 'Drapeau']}"
