@@ -2,8 +2,10 @@ import rrsr
 import pandas as pd
 import matplotlib.pyplot as plt
 import geopandas as gpd
+import random
 from shapely.geometry import Point
 from PIL import Image
+N_CHOIX_DRAPEAUX = 30
 deck = rrsr.Deck("data")
 world = gpd.read_file("custom.geo.json")
 
@@ -133,6 +135,16 @@ def confirm_rating(rating,ratings):
     else:
          return rating
 
+def random_flag_choices(correct_country):
+    available = [
+        name for name in df.index
+        if name != correct_country and pd.notna(df.at[name, "Drapeau"])
+    ]
+    count = min(max(N_CHOIX_DRAPEAUX - 1, 0), len(available))
+    choices = [correct_country] + random.sample(available, count)
+    random.shuffle(choices)
+    return choices
+
 print(deck.reviewing)
 
 while True:
@@ -233,15 +245,49 @@ while True:
                     print(f"Incorrect: {pays}")
                     ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
         elif mode=="D2": # nom -> drapeau
-            input(f"Drapeau de {pays}?")
-            file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
-            image = Image.open(file)
-            fig, ax = plt.subplots()
-            ax.imshow(image)
-            ax.axis("off")
-            plt.show()
-            r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
-            ratings(int(r))
+            if N_CHOIX_DRAPEAUX:
+                print(f"Choisis le drapeau de {pays} :")
+                choices = random_flag_choices(pays)
+                fig, axes = plt.subplots(1, len(choices), figsize=(3 * len(choices), 3))
+                choice_axes = [axes] if len(choices) == 1 else list(axes)
+
+                for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
+                    file = f"drapeaux2/{df.at[country, 'Drapeau']}"
+                    choice_ax.imshow(Image.open(file))
+                    choice_ax.set_title(str(i))
+                    choice_ax.axis("off")
+
+                selected = {"country": ""}
+
+                def select_flag(event):
+                    global rating
+                    if event.inaxes in choice_axes:
+                        index = choice_axes.index(event.inaxes)
+                        selected["country"] = choices[index]
+                    if selected["country"] == pays:
+                        print("Correct")
+                        rating = rrsr.RATING_GOOD
+                        plt.close(fig)
+                    else:
+                        print(f"Incorrect: {pays}")
+                        rating = rrsr.RATING_AGAIN
+                        
+                        plt.close(fig)
+
+                fig.canvas.mpl_connect("button_press_event", select_flag)
+                plt.show()
+                ratings(confirm_rating(rating,ratings))
+
+            else:
+                input(f"Drapeau de {pays}?")
+                file = f"drapeaux2/{df.at[pays, 'Drapeau']}"
+                image = Image.open(file)
+                fig, ax = plt.subplots()
+                ax.imshow(image)
+                ax.axis("off")
+                plt.show()
+                r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
+                ratings(int(r))
 
         elif mode=="C1": # capitale -> nom
             capitale = df.at[pays,"Capitale"]
