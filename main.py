@@ -7,11 +7,11 @@ import random
 from shapely.geometry import Point
 from PIL import Image
 N_CHOIX_DRAPEAUX = 16
-deck = rrsr.Deck("data")
-world = gpd.read_file("custom.geo.json")
+deck = rrsr.Deck("deck")
+world = gpd.read_file("assets/custom.geo.json")
 
 highlight = None
-df = pd.read_csv("stats.csv", index_col=0)
+df = pd.read_csv("assets/data.csv", index_col=0)
 def on_mouse_move(event):
 	global highlight,hovered
 
@@ -161,7 +161,7 @@ while True:
         card_name:str = card.name # type: ignore
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-        mode = "D2"
+        #mode = "D2"
 
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
@@ -232,7 +232,7 @@ while True:
             #answer = input("Réponse : ")
         elif mode=="D1": # drapeau -> nom
             print("Nom de ce pays?")
-            file = f"drapeaux2/{df.at[pays,"Drapeau"]}"
+            file = f"assets/drapeaux/{df.at[pays,"Drapeau"]}"
             image = Image.open(file)
             fig, ax = plt.subplots()
             ax.imshow(image)
@@ -261,7 +261,7 @@ while True:
                     unused_ax.axis("off")
 
                 for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
-                    file = f"drapeaux2/{df.at[country, 'Drapeau']}"
+                    file = f"assets/drapeaux/{df.at[country, 'Drapeau']}"
                     choice_ax.imshow(Image.open(file))
                     choice_ax.set_title(str(i))
                     choice_ax.axis("off")
@@ -305,7 +305,7 @@ while True:
 
             else:
                 input(f"Drapeau de {pays}?")
-                file = f"drapeaux2/{df.at[pays, 'Drapeau']}"
+                file = f"assets/drapeaux/{df.at[pays, 'Drapeau']}"
                 image = Image.open(file)
                 fig, ax = plt.subplots()
                 ax.imshow(image)
