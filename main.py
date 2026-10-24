@@ -6,12 +6,32 @@ import geopandas as gpd
 import random
 from shapely.geometry import Point
 from PIL import Image
+from platformdirs import user_data_path
+import os
+import shutil
+import sys
+from pathlib import Path
+print("HELLO WORLD")
+ASSET_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent)) / "assets"
+SHOW_RATINGS_DETAIL = False
+
+DATA_DIR = user_data_path(
+    "qpdm",
+    "RadoTheProgrammer",
+    ensure_exists=True
+)
+DECK_DIR = DATA_DIR/"deck"
+
 N_CHOIX_DRAPEAUX = 16
-deck = rrsr.Deck("deck")
-world = gpd.read_file("assets/custom.geo.json")
+
+if not os.path.exists(DECK_DIR):
+    shutil.copytree(ASSET_DIR / "deck", DECK_DIR)
+
+deck = rrsr.Deck(DECK_DIR)
+world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 
 highlight = None
-df = pd.read_csv("assets/data.csv", index_col=0)
+df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
 def on_mouse_move(event):
 	global highlight,hovered
 
@@ -130,7 +150,8 @@ def zoom_to_country(ax, country):
 	ax.set_ylim(min_y - padding, max_y + padding)
 
 def confirm_rating(rating,ratings):
-    out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
+    print(ratings)
+    out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n")
     if out:
          return int(out)
     else:
@@ -232,7 +253,7 @@ while True:
             #answer = input("Réponse : ")
         elif mode=="D1": # drapeau -> nom
             print("Nom de ce pays?")
-            file = f"assets/drapeaux/{df.at[pays,"Drapeau"]}"
+            file = ASSET_DIR / "drapeaux" / df.at[pays, "Drapeau"]
             image = Image.open(file)
             fig, ax = plt.subplots()
             ax.imshow(image)
@@ -261,7 +282,7 @@ while True:
                     unused_ax.axis("off")
 
                 for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
-                    file = f"assets/drapeaux/{df.at[country, 'Drapeau']}"
+                    file = ASSET_DIR / "drapeaux" / df.at[country, "Drapeau"]
                     choice_ax.imshow(Image.open(file))
                     choice_ax.set_title(str(i))
                     choice_ax.axis("off")
@@ -305,7 +326,7 @@ while True:
 
             else:
                 input(f"Drapeau de {pays}?")
-                file = f"assets/drapeaux/{df.at[pays, 'Drapeau']}"
+                file = ASSET_DIR / "drapeaux" / df.at[pays, "Drapeau"]
                 image = Image.open(file)
                 fig, ax = plt.subplots()
                 ax.imshow(image)

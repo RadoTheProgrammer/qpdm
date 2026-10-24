@@ -1,0 +1,241 @@
+243 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+243 INFO: Python: 3.13.3
+273 INFO: Platform: Windows-11-10.0.26200-SP0
+273 INFO: Python environment: C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv
+274 INFO: wrote C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.spec
+3870 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm',
+ 'C:\\Python313\\python313.zip',
+ 'C:\\Python313\\DLLs',
+ 'C:\\Python313\\Lib',
+ 'C:\\Python313',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv',
+ 'C:\\Users\\rrrad\\OneDrive - Education '
+ 'Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm']
+5134 INFO: Appending 'datas' from .spec
+5207 INFO: checking Analysis
+5288 INFO: Building because C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.py changed
+5288 INFO: Looking for Python shared library...
+5288 INFO: Using Python shared library: C:\Python313\python313.dll
+5288 INFO: Running Analysis Analysis-00.toc
+5288 INFO: Target bytecode optimization level: 0
+5288 INFO: Initializing module dependency graph...
+5290 INFO: Initializing module graph hook caches...
+5315 INFO: Analyzing modules for base_library.zip ...
+10513 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11385 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12660 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13539 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13991 INFO: Caching module dependency graph...
+14026 INFO: Analyzing C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.py
+14055 INFO: Processing standard module hook 'hook-pandas.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17492 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17514 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17539 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17565 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18147 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+18150 INFO: SetuptoolsInfo: initializing cached setuptools info...
+20269 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21521 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21726 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21847 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23484 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+25015 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30040 INFO: Processing standard module hook 'hook-pandas.plotting.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30101 INFO: Processing standard module hook 'hook-matplotlib.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31003 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+31375 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31538 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31643 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+32493 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+32672 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33722 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33816 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33957 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+34650 INFO: Processing standard module hook 'hook-dateutil.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+34754 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36896 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36903 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38377 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39040 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39822 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+40093 INFO: Processing standard module hook 'hook-geopandas.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40123 INFO: Processing standard module hook 'hook-shapely.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40345 INFO: Processing standard module hook 'hook-pyproj.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40408 WARNING: Datas for pyproj not found at:
+C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv\Library\share\proj
+40987 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+41004 INFO: Processing standard module hook 'hook-platformdirs.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+41078 INFO: Analyzing hidden import 'pyogrio._geometry'
+41079 INFO: Analyzing hidden import 'pyogrio.tests'
+41080 INFO: Analyzing hidden import 'pyogrio.tests.conftest'
+41093 INFO: Analyzing hidden import 'pyogrio.tests.test_arrow'
+41135 INFO: Analyzing hidden import 'pyogrio.tests.test_core'
+41163 INFO: Analyzing hidden import 'pyogrio.tests.test_geopandas_io'
+41282 INFO: Analyzing hidden import 'pyogrio.tests.test_path'
+41294 INFO: Analyzing hidden import 'pyogrio.tests.test_raw_io'
+41344 INFO: Analyzing hidden import 'pyogrio.tests.test_util'
+41348 INFO: Processing module hooks (post-graph stage)...
+41359 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41360 INFO: Matplotlib backend selection method: automatic discovery of used backends
+42210 INFO: Trying determine the default backend as first importable candidate from the list: ['QtAgg', 'Qt5Agg', 'Gtk4Agg', 'Gtk3Agg', 'TkAgg', 'WxAgg']
+52952 INFO: Selected matplotlib backends: ['TkAgg']
+52952 INFO: Extra dists for selected matplotlib backends: []
+52990 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+52992 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+54766 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55285 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55334 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55336 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56703 INFO: Performing binary vs. data reclassification (2264 entries)
+57121 INFO: Looking for ctypes DLLs
+57187 INFO: Analyzing run-time hooks ...
+57192 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+57195 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+57198 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+57200 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+57201 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+57202 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+57205 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+57215 INFO: Including run-time hook 'pyi_rth_pyproj.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+57274 INFO: Creating base_library.zip...
+57295 INFO: Looking for dynamic libraries
+59538 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\shapely.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pandas.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pyproj.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pyogrio.libs']
+59538 INFO: Extra DLL search directories (PATH): []
+61413 INFO: Warnings written to C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\build\main\warn-main.txt
+61515 INFO: Graph cross-reference written to C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\build\main\xref-main.html
+61587 INFO: checking PYZ
+61722 INFO: checking PKG
+61744 INFO: Building because toc changed
+61744 INFO: Building PKG (CArchive) main.pkg
+79854 INFO: Building PKG (CArchive) main.pkg completed successfully.
+79903 INFO: Bootloader C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+79903 INFO: checking EXE
+79925 INFO: Building because toc changed
+79926 INFO: Building EXE from EXE-00.toc
+79933 INFO: Copying bootloader EXE to C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\dist\main.exe
+79989 INFO: Copying icon to EXE
+80029 INFO: Copying 0 resources to EXE
+80029 INFO: Embedding manifest in EXE
+80066 INFO: Appending PKG archive to EXE
+80246 INFO: Fixing EXE headers
+80792 INFO: Building EXE from EXE-00.toc completed successfully.
+80836 INFO: Build complete! The results are available in: C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\dist
+(.venv) PS C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm> python -m PyInstaller --onefile --console --add-data "assets:assets" --collect-all pyogrio main.py
+233 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+233 INFO: Python: 3.13.3
+258 INFO: Platform: Windows-11-10.0.26200-SP0
+258 INFO: Python environment: C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv
+259 INFO: wrote C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.spec
+3808 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm',
+ 'C:\\Python313\\python313.zip',
+ 'C:\\Python313\\DLLs',
+ 'C:\\Python313\\Lib',
+ 'C:\\Python313',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv',
+ 'C:\\Users\\rrrad\\OneDrive - Education '
+ 'Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm']
+5597 INFO: Appending 'datas' from .spec
+5670 INFO: checking Analysis
+5771 INFO: Building because C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.py changed
+5771 INFO: Looking for Python shared library...
+5771 INFO: Using Python shared library: C:\Python313\python313.dll
+5771 INFO: Running Analysis Analysis-00.toc
+5771 INFO: Target bytecode optimization level: 0
+5771 INFO: Initializing module dependency graph...
+5773 INFO: Initializing module graph hook caches...
+5791 INFO: Analyzing modules for base_library.zip ...
+10107 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10969 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11178 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12225 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13408 INFO: Caching module dependency graph...
+13443 INFO: Analyzing C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.py
+13472 INFO: Processing standard module hook 'hook-pandas.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16931 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16952 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16976 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17001 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17604 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+17606 INFO: SetuptoolsInfo: initializing cached setuptools info...
+19786 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21039 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21264 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21380 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23090 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24588 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29432 INFO: Processing standard module hook 'hook-pandas.plotting.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29485 INFO: Processing standard module hook 'hook-matplotlib.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30340 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+30695 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30844 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30944 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31834 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+32009 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33043 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33140 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33278 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33979 INFO: Processing standard module hook 'hook-dateutil.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+34086 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36251 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36257 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+37698 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38370 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39149 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39413 INFO: Processing standard module hook 'hook-geopandas.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+39443 INFO: Processing standard module hook 'hook-shapely.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+39691 INFO: Processing standard module hook 'hook-pyproj.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+39754 WARNING: Datas for pyproj not found at:
+C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv\Library\share\proj
+40336 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+40351 INFO: Processing standard module hook 'hook-platformdirs.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40424 INFO: Analyzing hidden import 'pyogrio._geometry'
+40424 INFO: Analyzing hidden import 'pyogrio.tests'
+40425 INFO: Analyzing hidden import 'pyogrio.tests.conftest'
+40439 INFO: Analyzing hidden import 'pyogrio.tests.test_arrow'
+40480 INFO: Analyzing hidden import 'pyogrio.tests.test_core'
+40509 INFO: Analyzing hidden import 'pyogrio.tests.test_geopandas_io'
+40628 INFO: Analyzing hidden import 'pyogrio.tests.test_path'
+40639 INFO: Analyzing hidden import 'pyogrio.tests.test_raw_io'
+40692 INFO: Analyzing hidden import 'pyogrio.tests.test_util'
+40695 INFO: Processing module hooks (post-graph stage)...
+40706 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+40707 INFO: Matplotlib backend selection method: automatic discovery of used backends
+41559 INFO: Trying determine the default backend as first importable candidate from the list: ['QtAgg', 'Qt5Agg', 'Gtk4Agg', 'Gtk3Agg', 'TkAgg', 'WxAgg']
+52416 INFO: Selected matplotlib backends: ['TkAgg']
+52416 INFO: Extra dists for selected matplotlib backends: []
+52454 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+52457 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+54241 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+54763 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+54811 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+54813 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56217 INFO: Performing binary vs. data reclassification (2264 entries)
+56655 INFO: Looking for ctypes DLLs
+56723 INFO: Analyzing run-time hooks ...
+56728 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+56731 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+56733 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+56736 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+56738 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+56739 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+56741 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+56752 INFO: Including run-time hook 'pyi_rth_pyproj.py' from 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+56808 INFO: Creating base_library.zip...
+56829 INFO: Looking for dynamic libraries
+59127 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\shapely.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pandas.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pyproj.libs', 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages\\pyogrio.libs']
+59127 INFO: Extra DLL search directories (PATH): []
+61036 INFO: Warnings written to C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\build\main\warn-main.txt
+61125 INFO: Graph cross-reference written to C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\build\main\xref-main.html
+61198 INFO: checking PYZ
+61353 INFO: checking PKG
+61391 INFO: Building because toc changed
+61391 INFO: Building PKG (CArchive) main.pkg
+79053 INFO: Building PKG (CArchive) main.pkg completed successfully.
+79091 INFO: Bootloader C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+79091 INFO: checking EXE
+79133 INFO: Building because toc changed
+79133 INFO: Building EXE from EXE-00.toc

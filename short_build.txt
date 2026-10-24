@@ -1,0 +1,22 @@
+231 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+232 INFO: Python: 3.13.3
+257 INFO: Platform: Windows-11-10.0.26200-SP0
+257 INFO: Python environment: C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv
+258 INFO: wrote C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\main.spec
+3751 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm',
+ 'C:\\Python313\\python313.zip',
+ 'C:\\Python313\\DLLs',
+ 'C:\\Python313\\Lib',
+ 'C:\\Python313',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm\\.venv',
+ 'C:\\Users\\rrrad\\OneDrive - Education '
+ 'Vaud\\Documents\\coding\\qpdm\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\rrrad\\OneDrive - Education Vaud\\Documents\\coding\\qpdm']
+5550 INFO: Appending 'datas' from .spec
+5624 INFO: checking Analysis
+6004 INFO: checking PYZ
+6142 INFO: checking PKG
+6368 INFO: Bootloader C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+6368 INFO: checking EXE
+6407 INFO: Build complete! The results are available in: C:\Users\rrrad\OneDrive - Education Vaud\Documents\coding\qpdm\dist
