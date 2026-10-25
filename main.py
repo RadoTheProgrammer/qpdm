@@ -20,6 +20,8 @@ DATA_DIR = user_data_path(
     "RadoTheProgrammer",
     ensure_exists=True
 )
+
+print(DATA_DIR)
 DECK_DIR = DATA_DIR/"deck"
 
 N_CHOIX_DRAPEAUX = 16
