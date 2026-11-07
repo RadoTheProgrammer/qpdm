@@ -199,7 +199,7 @@ while True:
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
         #mode = "D2"
-        mode = "P1"
+        #mode = "P1"
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
 
