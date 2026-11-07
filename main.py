@@ -26,6 +26,7 @@ DECK_DIR = DATA_DIR/"deck"
 
 N_CHOIX_DRAPEAUX = 16
 
+QUIT_ANSWER = "quit"
 if not os.path.exists(DECK_DIR):
     shutil.copytree(ASSET_DIR / "deck", DECK_DIR)
 
@@ -153,7 +154,7 @@ def zoom_to_country(ax, country):
 
 def confirm_rating(rating,ratings):
     print(ratings)
-    out = input(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n")
+    out = input_with_quit(f"Confirme tu {rating}? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n")
     if out:
          return int(out)
     else:
@@ -169,13 +170,26 @@ def random_flag_choices(correct_country):
     random.shuffle(choices)
     return choices
 
+def input_with_quit(prompt):
+    answer = input(prompt)
+    if answer.lower() == QUIT_ANSWER:
+        print("Exiting...")
+        sys.exit(0)
+    return answer
+
+def flag_image_path(country: str) -> Path:
+    filename = df.at[country, "Drapeau"]
+    if pd.isna(filename):
+        raise ValueError(f"No flag image configured for {country}")
+    return ASSET_DIR / "drapeaux" / str(filename)
+
 print(deck.reviewing)
 
 while True:
     card = deck.pick()
     print(deck.status_overview())
     if isinstance(card, rrsr.Wait):
-        input(f"Wait for {card.duration} until {card.until}")
+        input_with_quit(f"Wait for {card.duration} until {card.until}")
     elif card is rrsr.FINISHED:
         print("Finished!")
         break
@@ -185,7 +199,7 @@ while True:
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
         #mode = "D2"
-
+        mode = "P1"
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
 
@@ -201,13 +215,12 @@ while True:
             plt.show()
 
             
-            answer = input("Réponse : ")
+            answer = input_with_quit("Réponse : ")
 
             if answer==pays:
                 print("Correct!")
                 ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
                 
-            else:
                 print(f"Incorrect! La bonne réponse est {pays}.")
                 ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
                 
@@ -234,7 +247,8 @@ while True:
                     plt.close(fig)
 
             enable_map_navigation(fig, ax, select_country)
-            plt.show()
+            plt.show() #proper way to quit
+
             plt.close(fig)
             if hovered["name_fr"].iloc[0] == pays:
                 print("Correct!")
@@ -252,16 +266,16 @@ while True:
                 ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
             plt.close(fig)
 
-            #answer = input("Réponse : ")
+            #answer = input_with_quit("Réponse : ")
         elif mode=="D1": # drapeau -> nom
             print("Nom de ce pays?")
-            file = ASSET_DIR / "drapeaux" / df.at[pays, "Drapeau"]
+            file = flag_image_path(pays)
             image = Image.open(file)
             fig, ax = plt.subplots()
             ax.imshow(image)
             ax.axis("off")
             plt.show()
-            answer = input()
+            answer = input_with_quit("")
             if answer == pays:
                     print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
@@ -284,7 +298,7 @@ while True:
                     unused_ax.axis("off")
 
                 for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
-                    file = ASSET_DIR / "drapeaux" / df.at[country, "Drapeau"]
+                    file = flag_image_path(country)
                     choice_ax.imshow(Image.open(file))
                     choice_ax.set_title(str(i))
                     choice_ax.axis("off")
@@ -327,19 +341,19 @@ while True:
                 ratings(confirm_rating(rating,ratings))
 
             else:
-                input(f"Drapeau de {pays}?")
-                file = ASSET_DIR / "drapeaux" / df.at[pays, "Drapeau"]
+                input_with_quit(f"Drapeau de {pays}?")
+                file = flag_image_path(pays)
                 image = Image.open(file)
                 fig, ax = plt.subplots()
                 ax.imshow(image)
                 ax.axis("off")
                 plt.show()
-                r = input(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
+                r = input_with_quit(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
                 ratings(int(r))
 
         elif mode=="C1": # capitale -> nom
             capitale = df.at[pays,"Capitale"]
-            answer = input(f"Pays avec comme capitale {capitale}?")
+            answer = input_with_quit(f"Pays avec comme capitale {capitale}?")
             if answer == pays:
                     print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
@@ -349,7 +363,7 @@ while True:
 
         elif mode=="C2": # nom -> capitale
             capitale = df.at[pays,"Capitale"]
-            answer = input(f"Capitale de {pays}?")
+            answer = input_with_quit(f"Capitale de {pays}?")
             if answer == capitale:
                     print("Correct")
                     ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
