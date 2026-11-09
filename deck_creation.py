@@ -9,6 +9,7 @@ df = pd.read_csv("assets/data.csv")
 u = np.random.random(len(df))
 keys = -np.log(u) / (df["Autres"]**10).to_numpy()
 df2 = df.iloc[np.argsort(keys)]
+df2 = df.sort_values(by="Autres", ascending=False)
 df2["mean5"] = df2["Autres"].rolling(25).mean()
 
 

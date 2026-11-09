@@ -187,6 +187,7 @@ print(deck.reviewing)
 
 while True:
     card = deck.pick()
+    print("\n"*20)
     print(deck.status_overview())
     if isinstance(card, rrsr.Wait):
         input_with_quit(f"Wait for {card.duration} until {card.until}")
@@ -198,7 +199,7 @@ while True:
         card_name:str = card.name # type: ignore
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-        #mode = "D2"
+        mode = "D2"
         #mode = "P1"
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
@@ -285,12 +286,13 @@ while True:
         elif mode=="D2": # nom -> drapeau
             if N_CHOIX_DRAPEAUX:
                 print(f"Choisis le drapeau de {pays} :")
+                
                 choices = random_flag_choices(pays)
                 columns = min(5, len(choices))
                 rows = (len(choices) + columns - 1) // columns
                 fig, axes = plt.subplots(
                     rows, columns,
-                    figsize=(3 * columns, 2.7 * rows),
+                    figsize=(2.2 * columns, 2 * rows),
                     squeeze=False,
                 )
                 choice_axes = list(axes.flat[:len(choices)])
