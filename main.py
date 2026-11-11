@@ -237,6 +237,7 @@ while True:
 
             world.plot(ax=ax)
             country = world[world["name_fr"] == pays]
+            pass
             ax.set_aspect("equal", adjustable="box")
             hovered = pd.DataFrame()
 
