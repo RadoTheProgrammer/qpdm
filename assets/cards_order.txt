@@ -1,0 +1,1164 @@
+France_P2
+France_D2
+France_C2
+Espagne_P2
+Espagne_D2
+Espagne_C2
+Canada_P2
+Canada_D2
+Canada_C2
+États-Unis_P2
+États-Unis_D2
+États-Unis_C2
+Italie_P2
+Italie_D2
+Italie_C2
+Russie_P2
+Russie_D2
+Russie_C2
+Allemagne_P2
+Allemagne_D2
+Allemagne_C2
+Chine_P2
+Chine_D2
+Chine_C2
+Portugal_P2
+Portugal_D2
+Portugal_C2
+Brésil_P2
+Brésil_D2
+Brésil_C2
+Australie_P2
+Australie_D2
+Australie_C2
+Maroc_P2
+Maroc_D2
+Maroc_C2
+Mexique_P2
+Mexique_D2
+Mexique_C2
+Royaume-Uni_P2
+Royaume-Uni_D2
+Royaume-Uni_C2
+Japon_P2
+Japon_D2
+Japon_C2
+Suisse_P2
+Suisse_D2
+Suisse_C2
+Algérie_P2
+Algérie_D2
+Algérie_C2
+Belgique_P2
+Belgique_D2
+Belgique_C2
+Inde_P2
+Inde_D2
+Inde_C2
+Argentine_P2
+Argentine_D2
+Argentine_C2
+Afrique du Sud_P2
+Afrique du Sud_D2
+Afrique du Sud_C2
+Égypte_P2
+Espagne_D1
+Égypte_D2
+États-Unis_P1
+Égypte_C2
+Italie_P1
+Suède_P2
+Allemagne_D1
+Suède_D2
+France_P1
+Suède_C2
+Italie_D1
+Irlande_P2
+Espagne_P1
+Irlande_D2
+Allemagne_C1
+Irlande_C2
+Allemagne_P1
+Turquie_P2
+Brésil_P1
+Turquie_D2
+Brésil_D1
+Turquie_C2
+Portugal_D1
+Norvège_P2
+Chine_P1
+Norvège_D2
+Australie_C1
+Norvège_C2
+Canada_C1
+Grèce_P2
+France_D1
+Grèce_D2
+Brésil_C1
+Grèce_C2
+Russie_D1
+Tunisie_P2
+Canada_P1
+Tunisie_D2
+Chine_C1
+Tunisie_C2
+Portugal_P1
+Corée du Nord_P2
+Mexique_C1
+Corée du Nord_D2
+Canada_D1
+Corée du Nord_C2
+Royaume-Uni_P1
+Corée du Sud_P2
+Italie_C1
+Corée du Sud_D2
+États-Unis_C1
+Corée du Sud_C2
+Chine_D1
+Finlande_P2
+Mexique_P1
+Finlande_D2
+Maroc_D1
+Finlande_C2
+Royaume-Uni_D1
+Madagascar_P2
+Russie_C1
+Madagascar_D2
+Royaume-Uni_C1
+Madagascar_C2
+Australie_P1
+République Démocratique du Congo_P2
+Maroc_P1
+République Démocratique du Congo_D2
+Inde_P1
+République Démocratique du Congo_C2
+Inde_D1
+Ukraine_P2
+Belgique_P1
+Ukraine_D2
+Suisse_D1
+Ukraine_C2
+Maroc_C1
+Chili_P2
+Suisse_P1
+Chili_D2
+Australie_D1
+Chili_C2
+Argentine_P1
+Pays-Bas_P2
+Japon_D1
+Pays-Bas_D2
+Russie_P1
+Pays-Bas_C2
+Belgique_D1
+Pologne_P2
+France_C1
+Pologne_D2
+Inde_C1
+Pologne_C2
+Suède_D1
+République du Congo_P2
+Japon_P1
+République du Congo_D2
+Algérie_D1
+République du Congo_C2
+Portugal_C1
+Danemark_P2
+Belgique_C1
+Danemark_D2
+Espagne_C1
+Danemark_C2
+Suisse_C1
+Islande_P2
+Afrique du Sud_C1
+Islande_D2
+Égypte_D1
+Islande_C2
+Suède_P1
+Autriche_P2
+Suède_C1
+Autriche_D2
+Irlande_C1
+Autriche_C2
+Afrique du Sud_D1
+Arabie Saoudite_P2
+Turquie_D1
+Arabie Saoudite_D2
+Argentine_C1
+Arabie Saoudite_C2
+Algérie_C1
+Pérou_P2
+Norvège_P1
+Pérou_D2
+Grèce_D1
+Pérou_C2
+Argentine_D1
+Cuba_P2
+Norvège_C1
+Cuba_D2
+Tunisie_D1
+Cuba_C2
+Corée du Nord_D1
+Iran_P2
+Turquie_C1
+Iran_D2
+Turquie_P1
+Iran_C2
+États-Unis_D1
+Lituanie_P2
+Corée du Sud_P1
+Lituanie_D2
+Grèce_P1
+Lituanie_C2
+Égypte_C1
+Colombie_P2
+Irlande_D1
+Colombie_D2
+Madagascar_C1
+Colombie_C2
+Algérie_P1
+Luxembourg_P2
+Mexique_D1
+Luxembourg_D2
+Tunisie_P1
+Luxembourg_C2
+Afrique du Sud_P1
+Nouvelle-Zélande_P2
+Ukraine_D1
+Nouvelle-Zélande_D2
+République Démocratique du Congo_D1
+Nouvelle-Zélande_C2
+Tunisie_C1
+Roumanie_P2
+Corée du Sud_D1
+Roumanie_D2
+Norvège_D1
+Roumanie_C2
+Finlande_P1
+Mongolie_P2
+Pays-Bas_D1
+Mongolie_D2
+Madagascar_D1
+Mongolie_C2
+Finlande_D1
+Croatie_P2
+Irlande_P1
+Croatie_D2
+Pays-Bas_C1
+Croatie_C2
+Grèce_C1
+Estonie_P2
+Chili_P1
+Estonie_D2
+Égypte_P1
+Estonie_C2
+Pologne_D1
+Irak_P2
+République du Congo_D1
+Irak_D2
+République Démocratique du Congo_C1
+Irak_C2
+Ukraine_P1
+Israël_P2
+Chili_C1
+Israël_D2
+République du Congo_P1
+Israël_C2
+Corée du Sud_C1
+Lettonie_P2
+Islande_D1
+Lettonie_D2
+Corée du Nord_C1
+Lettonie_C2
+Arabie Saoudite_D1
+Uruguay_P2
+Danemark_C1
+Uruguay_D2
+Arabie Saoudite_C1
+Uruguay_C2
+Pologne_C1
+Indonésie_P2
+Madagascar_P1
+Indonésie_D2
+Japon_C1
+Indonésie_C2
+Danemark_P1
+Hongrie_P2
+Cuba_C1
+Hongrie_D2
+Corée du Nord_P1
+Hongrie_C2
+Pérou_P1
+Mali_P2
+Arabie Saoudite_P1
+Mali_D2
+Iran_D1
+Mali_C2
+Lituanie_P1
+Thaïlande_P2
+Autriche_C1
+Thaïlande_D2
+République du Congo_C1
+Thaïlande_C2
+Islande_C1
+Pakistan_P2
+Danemark_D1
+Pakistan_D2
+Colombie_D1
+Pakistan_C2
+Luxembourg_D1
+Sénégal_P2
+Iran_P1
+Sénégal_D2
+Luxembourg_C1
+Sénégal_C2
+Iran_C1
+Niger_P2
+Nouvelle-Zélande_C1
+Niger_D2
+Finlande_C1
+Niger_C2
+Pays-Bas_P1
+Biélorussie_P2
+Pérou_C1
+Biélorussie_D2
+Autriche_P1
+Biélorussie_C2
+Nouvelle-Zélande_P1
+Bolivie_P2
+Luxembourg_P1
+Bolivie_D2
+Roumanie_P1
+Bolivie_C2
+Colombie_C1
+Libye_P2
+Mongolie_P1
+Libye_D2
+Autriche_D1
+Libye_C2
+Cuba_D1
+Venezuela_P2
+Nouvelle-Zélande_D1
+Venezuela_D2
+Lituanie_C1
+Venezuela_C2
+Mongolie_D1
+Albanie_P2
+Ukraine_C1
+Albanie_D2
+Irak_C1
+Albanie_C2
+Colombie_P1
+Viêt Nam_P2
+République Démocratique du Congo_P1
+Viêt Nam_D2
+Israël_C1
+Viêt Nam_C2
+Islande_P1
+Équateur_P2
+Irak_D1
+Équateur_D2
+Roumanie_C1
+Équateur_C2
+Croatie_C1
+République Tchèque_P2
+Uruguay_P1
+République Tchèque_D2
+Israël_P1
+République Tchèque_C2
+Lettonie_P1
+Afghanistan_P2
+Pérou_D1
+Afghanistan_D2
+Indonésie_C1
+Afghanistan_C2
+Estonie_D1
+Paraguay_P2
+Croatie_D1
+Paraguay_D2
+Uruguay_D1
+Paraguay_C2
+Hongrie_C1
+Slovaquie_P2
+Lettonie_C1
+Slovaquie_D2
+Irak_P1
+Slovaquie_C2
+Israël_D1
+Kazakhstan_P2
+Hongrie_D1
+Kazakhstan_D2
+Cuba_P1
+Kazakhstan_C2
+Thaïlande_C1
+Bulgarie_P2
+Mali_P1
+Bulgarie_D2
+Estonie_C1
+Bulgarie_C2
+Thaïlande_D1
+Soudan_P2
+Estonie_P1
+Soudan_D2
+Chili_D1
+Soudan_C2
+Hongrie_P1
+Slovénie_P2
+Niger_C1
+Slovénie_D2
+Pakistan_P1
+Slovénie_C2
+Uruguay_C1
+Côte d'Ivoire_P2
+Biélorussie_D1
+Côte d'Ivoire_D2
+Lituanie_D1
+Côte d'Ivoire_C2
+Mali_C1
+Nigeria_P2
+Sénégal_C1
+Nigeria_D2
+Pakistan_C1
+Nigeria_C2
+Bolivie_D1
+Syrie_P2
+Indonésie_D1
+Syrie_D2
+Lettonie_D1
+Syrie_C2
+Roumanie_D1
+Guinée_P2
+Niger_D1
+Guinée_D2
+Niger_P1
+Guinée_C2
+Albanie_D1
+Serbie_P2
+Mongolie_C1
+Serbie_D2
+Venezuela_P1
+Serbie_C2
+Venezuela_C1
+Chypre_P2
+Libye_P1
+Chypre_D2
+Libye_D1
+Chypre_C2
+Viêt Nam_D1
+Éthiopie_P2
+Biélorussie_C1
+Éthiopie_D2
+Croatie_P1
+Éthiopie_C2
+République Tchèque_P1
+Liban_P2
+Pologne_P1
+Liban_D2
+République Tchèque_C1
+Liban_C2
+Albanie_P1
+Panama_P2
+Équateur_P1
+Panama_D2
+Équateur_C1
+Panama_C2
+Afghanistan_P1
+Somalie_P2
+Biélorussie_P1
+Somalie_D2
+Bolivie_P1
+Somalie_C2
+Équateur_D1
+Cameroun_P2
+Slovaquie_D1
+Cameroun_D2
+Sénégal_D1
+Cameroun_C2
+République Tchèque_D1
+Malte_P2
+Paraguay_C1
+Malte_D2
+Pakistan_D1
+Malte_C2
+Sénégal_P1
+Monaco_P2
+Thaïlande_P1
+Monaco_D2
+Paraguay_D1
+Monaco_C2
+Soudan_D1
+Qatar_P2
+Venezuela_D1
+Qatar_D2
+Mali_D1
+Qatar_C2
+Afghanistan_C1
+Yémen_P2
+Bolivie_C1
+Yémen_D2
+Indonésie_P1
+Yémen_C2
+Bulgarie_D1
+Andorre_P2
+Viêt Nam_P1
+Andorre_D2
+Viêt Nam_C1
+Andorre_C2
+Bulgarie_P1
+Émirats Arabes Unis_P2
+Slovénie_P1
+Émirats Arabes Unis_D2
+Albanie_C1
+Émirats Arabes Unis_C2
+Côte d'Ivoire_C1
+Haïti_P2
+Syrie_C1
+Haïti_D2
+Kazakhstan_P1
+Haïti_C2
+Nigeria_C1
+Laos_P2
+Slovénie_C1
+Laos_D2
+Syrie_D1
+Laos_C2
+Syrie_P1
+Philippines_P2
+Slovaquie_P1
+Philippines_D2
+Soudan_P1
+Philippines_C2
+Afghanistan_D1
+Kenya_P2
+Nigeria_D1
+Kenya_D2
+Guinée_P1
+Kenya_C2
+Chypre_D1
+Ouzbékistan_P2
+Libye_C1
+Ouzbékistan_D2
+Serbie_P1
+Ouzbékistan_C2
+Paraguay_P1
+Cambodge_P2
+Kazakhstan_C1
+Cambodge_D2
+Slovénie_D1
+Cambodge_C2
+Côte d'Ivoire_P1
+Macédoine du Nord_P2
+Serbie_C1
+Macédoine du Nord_D2
+Panama_P1
+Macédoine du Nord_C2
+Soudan_C1
+Népal_P2
+Liban_D1
+Népal_D2
+Éthiopie_D1
+Népal_C2
+Éthiopie_P1
+Vatican_P2
+Panama_C1
+Vatican_D2
+Kazakhstan_D1
+Vatican_C2
+Panama_D1
+Bosnie-Herzégovine_P2
+Somalie_C1
+Bosnie-Herzégovine_D2
+Slovaquie_C1
+Bosnie-Herzégovine_C2
+Guinée_D1
+Costa Rica_P2
+Somalie_P1
+Costa Rica_D2
+Malte_C1
+Costa Rica_C2
+Malte_P1
+Mauritanie_P2
+Monaco_C1
+Mauritanie_D2
+Malte_D1
+Mauritanie_C2
+Cameroun_D1
+Jordanie_P2
+Guinée_C1
+Jordanie_D2
+Liban_P1
+Jordanie_C2
+Qatar_D1
+Moldavie_P2
+Chypre_P1
+Moldavie_D2
+Cameroun_C1
+Moldavie_C2
+Monaco_D1
+Monténégro_P2
+Andorre_P1
+Monténégro_D2
+Somalie_D1
+Monténégro_C2
+Chypre_C1
+Zimbabwe_P2
+Monaco_P1
+Zimbabwe_D2
+Cameroun_P1
+Zimbabwe_C2
+Laos_D1
+Sri Lanka_P2
+Qatar_P1
+Sri Lanka_D2
+Côte d'Ivoire_D1
+Sri Lanka_C2
+Éthiopie_C1
+Arménie_P2
+Philippines_P1
+Arménie_D2
+Émirats Arabes Unis_C1
+Arménie_C2
+Émirats Arabes Unis_P1
+Jamaïque_P2
+Yémen_P1
+Jamaïque_D2
+Yémen_C1
+Jamaïque_C2
+Haïti_C1
+Malaisie_P2
+Yémen_D1
+Malaisie_D2
+Andorre_C1
+Malaisie_C2
+Andorre_D1
+Angola_P2
+Qatar_C1
+Angola_D2
+Macédoine du Nord_P1
+Angola_C2
+Laos_C1
+Kosovo_P2
+Cambodge_C1
+Kosovo_D2
+Haïti_D1
+Kosovo_C2
+Ouzbékistan_C1
+République Dominicaine_P2
+Cambodge_D1
+République Dominicaine_D2
+Liban_C1
+République Dominicaine_C2
+Serbie_D1
+Togo_P2
+Vatican_C1
+Togo_D2
+Kenya_P1
+Togo_C2
+Macédoine du Nord_D1
+Tchad_P2
+Népal_P1
+Tchad_D2
+Népal_C1
+Tchad_C2
+Ouzbékistan_P1
+Turkménistan_P2
+Cambodge_P1
+Turkménistan_D2
+Kenya_D1
+Turkménistan_C2
+Vatican_D1
+Oman_P2
+Mauritanie_C1
+Oman_D2
+Ouzbékistan_D1
+Oman_C2
+Bosnie-Herzégovine_P1
+Tanzanie_P2
+Nigeria_P1
+Tanzanie_D2
+Jordanie_P1
+Tanzanie_C2
+Kenya_C1
+Guatemala_P2
+Costa Rica_P1
+Guatemala_D2
+Macédoine du Nord_C1
+Guatemala_C2
+Philippines_D1
+Guyana_P2
+Vatican_P1
+Guyana_D2
+Monténégro_C1
+Guyana_C2
+Zimbabwe_D1
+Taïwan_P2
+Bulgarie_C1
+Taïwan_D2
+Zimbabwe_P1
+Taïwan_C2
+Jordanie_C1
+Bangladesh_P2
+Moldavie_C1
+Bangladesh_D2
+Zimbabwe_C1
+Bangladesh_C2
+Costa Rica_C1
+Cap-Vert_P2
+Bosnie-Herzégovine_D1
+Cap-Vert_D2
+Arménie_D1
+Cap-Vert_C2
+Émirats Arabes Unis_D1
+Géorgie_P2
+Sri Lanka_P1
+Géorgie_D2
+Mauritanie_P1
+Géorgie_C2
+Laos_P1
+Honduras_P2
+Bosnie-Herzégovine_C1
+Honduras_D2
+Moldavie_P1
+Honduras_C2
+Mauritanie_D1
+Bénin_P2
+Philippines_C1
+Bénin_D2
+Angola_D1
+Bénin_C2
+Jamaïque_C1
+Papouasie-Nouvelle-Guinée_P2
+Malaisie_C1
+Papouasie-Nouvelle-Guinée_D2
+Jamaïque_D1
+Papouasie-Nouvelle-Guinée_C2
+République Dominicaine_P1
+Birmanie_P2
+Arménie_C1
+Birmanie_D2
+Kosovo_D1
+Birmanie_C2
+Malaisie_P1
+Namibie_P2
+Togo_P1
+Namibie_D2
+Sri Lanka_D1
+Namibie_C2
+Costa Rica_D1
+Suriname_P2
+Sri Lanka_C1
+Suriname_D2
+Arménie_P1
+Suriname_C2
+Tchad_C1
+Zambie_P2
+Kosovo_P1
+Zambie_D2
+Monténégro_D1
+Zambie_C2
+Jordanie_D1
+Ghana_P2
+Togo_C1
+Ghana_D2
+Oman_P1
+Ghana_C2
+République Dominicaine_C1
+Mozambique_P2
+Kosovo_C1
+Mozambique_D2
+Togo_D1
+Mozambique_C2
+Angola_C1
+Soudan du Sud_P2
+Monténégro_P1
+Soudan du Sud_D2
+Moldavie_D1
+Soudan du Sud_C2
+Turkménistan_C1
+Burkina Faso_P2
+Turkménistan_D1
+Burkina Faso_D2
+Guyana_D1
+Burkina Faso_C2
+Guyana_P1
+Gabon_P2
+Tanzanie_C1
+Gabon_D2
+Taïwan_P1
+Gabon_C2
+Jamaïque_P1
+Nicaragua_P2
+Malaisie_D1
+Nicaragua_D2
+Haïti_P1
+Nicaragua_C2
+Cap-Vert_D1
+Rwanda_P2
+Angola_P1
+Rwanda_D2
+Bangladesh_P1
+Rwanda_C2
+Taïwan_C1
+Azerbaïdjan_P2
+Guatemala_C1
+Azerbaïdjan_D2
+Népal_D1
+Azerbaïdjan_C2
+Tanzanie_P1
+Liechtenstein_P2
+Bangladesh_D1
+Liechtenstein_D2
+Tchad_D1
+Liechtenstein_C2
+Géorgie_D1
+Saint-Marin_P2
+Bénin_P1
+Saint-Marin_D2
+Bénin_C1
+Saint-Marin_C2
+République Dominicaine_D1
+Singapour_P2
+Géorgie_P1
+Singapour_D2
+Birmanie_P1
+Singapour_C2
+Bangladesh_C1
+Érythrée_P2
+Tanzanie_D1
+Érythrée_D2
+Papouasie-Nouvelle-Guinée_D1
+Érythrée_C2
+Cap-Vert_P1
+Bahamas_P2
+Oman_C1
+Bahamas_D2
+Bénin_D1
+Bahamas_C2
+Honduras_P1
+Fidji_P2
+Namibie_D1
+Fidji_D2
+Suriname_C1
+Fidji_C2
+Guatemala_P1
+République Centrafricaine_P2
+Guyana_C1
+République Centrafricaine_D2
+Birmanie_C1
+République Centrafricaine_C2
+Oman_D1
+Salvador_P2
+Suriname_D1
+Salvador_D2
+Mozambique_P1
+Salvador_C2
+Namibie_P1
+Maurice_P2
+Birmanie_D1
+Maurice_D2
+Papouasie-Nouvelle-Guinée_C1
+Maurice_C2
+Mozambique_D1
+Guinée Équatoriale_P2
+Tchad_P1
+Guinée Équatoriale_D2
+Ghana_P1
+Guinée Équatoriale_C2
+Burkina Faso_D1
+Ouganda_P2
+Zambie_D1
+Ouganda_D2
+Guatemala_D1
+Ouganda_C2
+Burkina Faso_C1
+Belize_P2
+Zambie_P1
+Belize_D2
+Suriname_P1
+Belize_C2
+Burkina Faso_P1
+Bhoutan_P2
+Nicaragua_C1
+Bhoutan_D2
+Nicaragua_P1
+Bhoutan_C2
+Ghana_C1
+Botswana_P2
+Soudan du Sud_P1
+Botswana_D2
+Papouasie-Nouvelle-Guinée_P1
+Botswana_C2
+Azerbaïdjan_D1
+Koweït_P2
+Honduras_D1
+Koweït_D2
+Azerbaïdjan_C1
+Koweït_C2
+Ghana_D1
+Comores_P2
+Zambie_C1
+Comores_D2
+Namibie_C1
+Comores_C2
+Azerbaïdjan_P1
+Djibouti_P2
+Saint-Marin_P1
+Djibouti_D2
+Soudan du Sud_C1
+Djibouti_C2
+Taïwan_D1
+Guinée-Bissau_P2
+Gabon_D1
+Guinée-Bissau_D2
+Liechtenstein_C1
+Guinée-Bissau_C2
+Singapour_C1
+Lesotho_P2
+Gabon_P1
+Lesotho_D2
+Érythrée_P1
+Lesotho_C2
+Rwanda_C1
+Maldives_P2
+Bahamas_C1
+Maldives_D2
+Honduras_C1
+Maldives_C2
+Érythrée_D1
+Tadjikistan_P2
+Saint-Marin_C1
+Tadjikistan_D2
+Cap-Vert_C1
+Tadjikistan_C2
+Bahamas_D1
+Kirghizistan_P2
+Rwanda_D1
+Kirghizistan_D2
+Turkménistan_P1
+Kirghizistan_C2
+Fidji_D1
+Liberia_P2
+Bahamas_P1
+Liberia_D2
+Mozambique_C1
+Liberia_C2
+Géorgie_C1
+Seychelles_P2
+Érythrée_C1
+Seychelles_D2
+Soudan du Sud_D1
+Seychelles_C2
+République Centrafricaine_P1
+Gambie_P2
+Maurice_D1
+Gambie_D2
+Salvador_C1
+Gambie_C2
+Salvador_D1
+Sierra Leone_P2
+Fidji_C1
+Sierra Leone_D2
+Salvador_P1
+Sierra Leone_C2
+République Centrafricaine_D1
+Burundi_P2
+Ouganda_D1
+Burundi_D2
+Singapour_P1
+Burundi_C2
+Ouganda_C1
+Dominique_P2
+Liechtenstein_P1
+Dominique_D2
+Rwanda_P1
+Dominique_C2
+Maurice_P1
+Malawi_P2
+Fidji_P1
+Malawi_D2
+Botswana_C1
+Malawi_C2
+Belize_P1
+Eswatini_P2
+Ouganda_P1
+Eswatini_D2
+Comores_P1
+Eswatini_C2
+Liechtenstein_D1
+Bahreïn_P2
+Guinée Équatoriale_D1
+Bahreïn_D2
+Botswana_P1
+Bahreïn_C2
+Djibouti_D1
+Barbade_P2
+Djibouti_C1
+Barbade_D2
+Guinée Équatoriale_C1
+Barbade_C2
+Belize_C1
+Sainte-Lucie_P2
+Bhoutan_P1
+Sainte-Lucie_D2
+Lesotho_P1
+Sainte-Lucie_C2
+Koweït_P1
+États Fédérés de Micronésie_P2
+Bhoutan_D1
+États Fédérés de Micronésie_D2
+République Centrafricaine_C1
+États Fédérés de Micronésie_C2
+Botswana_D1
+Trinité-et-Tobago_P2
+Koweït_C1
+Trinité-et-Tobago_D2
+Maldives_D1
+Trinité-et-Tobago_C2
+Lesotho_D1
+Brunei_P2
+Maurice_C1
+Brunei_D2
+Djibouti_P1
+Brunei_C2
+Tadjikistan_D1
+Grenade_P2
+Tadjikistan_P1
+Grenade_D2
+Gabon_C1
+Grenade_C2
+Saint-Marin_D1
+Îles Marshall_P2
+Comores_D1
+Îles Marshall_D2
+Kirghizistan_C1
+Îles Marshall_C2
+Bhoutan_C1
+Saint-Vincent-et-les-Grenadines_P2
+Belize_D1
+Saint-Vincent-et-les-Grenadines_D2
+Tadjikistan_C1
+Saint-Vincent-et-les-Grenadines_C2
+Maldives_C1
+Tonga_P2
+Nicaragua_D1
+Tonga_D2
+Guinée-Bissau_D1
+Tonga_C2
+Guinée Équatoriale_P1
+Îles Salomon_P2
+Sierra Leone_C1
+Îles Salomon_D2
+Sierra Leone_D1
+Îles Salomon_C2
+Liberia_D1
+Vanuatu_P2
+Kirghizistan_P1
+Vanuatu_D2
+Seychelles_C1
+Vanuatu_C2
+Guinée-Bissau_P1
+Antigua-et-Barbuda_P2
+Liberia_P1
+Antigua-et-Barbuda_D2
+Guinée-Bissau_C1
+Antigua-et-Barbuda_C2
+Singapour_D1
+Samoa_P2
+Malawi_D1
+Samoa_D2
+Dominique_C1
+Samoa_C2
+Eswatini_D1
+Sao Tomé-et-Principe_P2
+Dominique_P1
+Sao Tomé-et-Principe_D2
+Eswatini_C1
+Sao Tomé-et-Principe_C2
+Bahreïn_D1
+Saint-Christophe- et-Niévès_P2
+Maldives_P1
+Saint-Christophe- et-Niévès_D2
+Sierra Leone_P1
+Saint-Christophe- et-Niévès_C2
+Bahreïn_P1
+Timor Oriental_P2
+Dominique_D1
+Timor Oriental_D2
+Liberia_C1
+Timor Oriental_C2
+Koweït_D1
+Palaos_P2
+Kirghizistan_D1
+Palaos_D2
+Barbade_D1
+Palaos_C2
+Burundi_D1
+Nauru_P2
+Eswatini_P1
+Nauru_D2
+Sainte-Lucie_P1
+Nauru_C2
+Barbade_C1
+Brunei_C1
+Îles Marshall_C1
+Îles Marshall_D1
+Nauru_D1
+Îles Salomon_C1
+Samoa_C1
+Brunei_D1
+Saint-Christophe- et-Niévès_D1
+Gambie_P1
+Grenade_D1
+Vanuatu_C1
+Sainte-Lucie_C1
+Burundi_P1
+États Fédérés de Micronésie_P1
+Timor Oriental_D1
+Comores_C1
+Saint-Vincent-et-les-Grenadines_C1
+Palaos_C1
+Trinité-et-Tobago_P1
+Samoa_D1
+Vanuatu_P1
+Vanuatu_D1
+Palaos_P1
+Tonga_D1
+Saint-Vincent-et-les-Grenadines_P1
+Trinité-et-Tobago_D1
+Nauru_C1
+Îles Marshall_P1
+Palaos_D1
+Timor Oriental_C1
+Brunei_P1
+Sao Tomé-et-Principe_D1
+Saint-Christophe- et-Niévès_C1
+Lesotho_C1
+Sao Tomé-et-Principe_P1
+Grenade_C1
+Gambie_C1
+Trinité-et-Tobago_C1
+Antigua-et-Barbuda_D1
+Gambie_D1
+Tonga_P1
+Timor Oriental_P1
+Burundi_C1
+États Fédérés de Micronésie_C1
+Îles Salomon_P1
+Seychelles_D1
+Saint-Vincent-et-les-Grenadines_D1
+Grenade_P1
+Îles Salomon_D1
+Tonga_C1
+Bahreïn_C1
+Sao Tomé-et-Principe_C1
+Malawi_C1
+Sainte-Lucie_D1
+Barbade_P1
+Malawi_P1
+Nauru_P1
+Antigua-et-Barbuda_C1
+Samoa_P1
+Saint-Christophe- et-Niévès_P1
+Seychelles_P1
+Antigua-et-Barbuda_P1
+États Fédérés de Micronésie_D1

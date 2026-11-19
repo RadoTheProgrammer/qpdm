@@ -35,6 +35,18 @@ world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 
 highlight = None
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
+def order_cards(deck:rrsr.Deck):
+    with open(ASSET_DIR / "cards_order.txt", "r") as f:
+        order_names = [line.strip() for line in f.readlines()]
+    order = list(deck.cards.index)
+    positions = list(range(len(order)))
+
+    for pos, label in zip(positions, order_names):
+        order[pos] = label
+
+    deck.cards = deck.cards.loc[order]
+
+    print(deck.new)
 def on_mouse_move(event):
 	global highlight,hovered
 
@@ -183,7 +195,7 @@ def flag_image_path(country: str) -> Path:
         raise ValueError(f"No flag image configured for {country}")
     return ASSET_DIR / "drapeaux" / str(filename)
 
-print(deck.reviewing)
+order_cards(deck)
 
 while True:
     card = deck.pick()

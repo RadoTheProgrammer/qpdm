@@ -5,6 +5,9 @@
 		},
 		{
 			"path": "../spaced-repetition"
+		},
+		{
+			"path": "../chess-daily-graph"
 		}
 	],
 	"settings": {}
