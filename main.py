@@ -11,6 +11,17 @@ import os
 import shutil
 import sys
 from pathlib import Path
+
+plt.rcParams.update({
+    "figure.facecolor": "black",
+    "axes.facecolor": "black",
+    "text.color": "white",
+    "axes.labelcolor": "white",
+    "axes.titlecolor": "white",
+    "xtick.color": "white",
+    "ytick.color": "white",
+})
+
 print("HELLO WORLD")
 ASSET_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent)) / "assets"
 SHOW_RATINGS_DETAIL = False
@@ -233,7 +244,7 @@ while True:
             if answer==pays:
                 print("Correct!")
                 ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-                
+            else:
                 print(f"Incorrect! La bonne réponse est {pays}.")
                 ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
                 

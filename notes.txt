@@ -1,0 +1,3 @@
+"Reviewing_now" and "learning" of course they should be priorised.
+Reviewing_now: if you miss it in the day you might not come back
+Learning: if not too late, do it! if it's technically late, then ... no need to prioritise before reviewing_now
