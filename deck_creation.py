@@ -25,7 +25,7 @@ for i,pays in enumerate(df2["Pays"]):
         if i>= DECALAGE:
             icard = random.randrange(DECALAGE)
             card_name2 = cards_ram[icard][:-1] + "1"
-            cards.append(card_name2)
+            #cards.append(card_name2)
             del cards_ram[icard]
 
 random.shuffle(cards_ram)
