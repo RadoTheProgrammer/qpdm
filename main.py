@@ -47,14 +47,19 @@ world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 highlight = None
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
 def order_cards(deck:rrsr.Deck):
-    with open(ASSET_DIR / "cards_order.txt", "r") as f:
-        order_names = [line.strip() for line in f.readlines()]
+    
+    with open(ASSET_DIR / "cards_order.txt", "r", errors="replace") as f:
+        order_names = [
+            line.strip()
+            for line in f
+        ]
+        
     order = list(deck.cards.index)
     positions = list(range(len(order)))
 
     for pos, label in zip(positions, order_names):
         order[pos] = label
-
+    print(deck.cards.loc[order[0]])
     deck.cards = deck.cards.loc[order]
 
     print(deck.new)

@@ -4,7 +4,7 @@ import rrsr
 import random
 import matplotlib.pyplot as plt
 DECALAGE = 21
-df = pd.read_csv("assets/data.csv", encoding="utf-8-sig")
+df = pd.read_csv("assets/data.csv")
 
 u = np.random.random(len(df))
 keys = -np.log(u) / (df["Autres"]**10).to_numpy()
@@ -29,8 +29,8 @@ for i,pays in enumerate(df2["Pays"]):
             del cards_ram[icard]
 
 random.shuffle(cards_ram)
-for card in cards_ram:
-    cards.append(card[:-1] + "1")
+# for card in cards_ram:
+#     cards.append(card[:-1] + "1")
 with open("assets/cards_order.txt", "w") as f:
     for card in cards:
         f.write(card + "\n")
