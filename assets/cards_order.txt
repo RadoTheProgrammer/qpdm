@@ -7,9 +7,9 @@ Espagne_C2
 Canada_P2
 Canada_D2
 Canada_C2
-ï¿½tats-Unis_P2
-ï¿½tats-Unis_D2
-ï¿½tats-Unis_C2
+États-Unis_P2
+États-Unis_D2
+États-Unis_C2
 Italie_P2
 Italie_D2
 Italie_C2
@@ -25,9 +25,9 @@ Chine_C2
 Portugal_P2
 Portugal_D2
 Portugal_C2
-Brï¿½sil_P2
-Brï¿½sil_D2
-Brï¿½sil_C2
+Brésil_P2
+Brésil_D2
+Brésil_C2
 Australie_P2
 Australie_D2
 Australie_C2
@@ -46,9 +46,9 @@ Japon_C2
 Suisse_P2
 Suisse_D2
 Suisse_C2
-Algï¿½rie_P2
-Algï¿½rie_D2
-Algï¿½rie_C2
+Algérie_P2
+Algérie_D2
+Algérie_C2
 Belgique_P2
 Belgique_D2
 Belgique_C2
@@ -61,42 +61,42 @@ Argentine_C2
 Afrique du Sud_P2
 Afrique du Sud_D2
 Afrique du Sud_C2
-ï¿½gypte_P2
-ï¿½gypte_D2
-ï¿½gypte_C2
-Suï¿½de_P2
-Suï¿½de_D2
-Suï¿½de_C2
+Égypte_P2
+Égypte_D2
+Égypte_C2
+Suède_P2
+Suède_D2
+Suède_C2
 Irlande_P2
 Irlande_D2
 Irlande_C2
 Turquie_P2
 Turquie_D2
 Turquie_C2
-Norvï¿½ge_P2
-Norvï¿½ge_D2
-Norvï¿½ge_C2
-Grï¿½ce_P2
-Grï¿½ce_D2
-Grï¿½ce_C2
+Norvège_P2
+Norvège_D2
+Norvège_C2
+Grèce_P2
+Grèce_D2
+Grèce_C2
 Tunisie_P2
 Tunisie_D2
 Tunisie_C2
-Corï¿½e du Nord_P2
-Corï¿½e du Nord_D2
-Corï¿½e du Nord_C2
-Corï¿½e du Sud_P2
-Corï¿½e du Sud_D2
-Corï¿½e du Sud_C2
+Corée du Nord_P2
+Corée du Nord_D2
+Corée du Nord_C2
+Corée du Sud_P2
+Corée du Sud_D2
+Corée du Sud_C2
 Finlande_P2
 Finlande_D2
 Finlande_C2
 Madagascar_P2
 Madagascar_D2
 Madagascar_C2
-Rï¿½publique Dï¿½mocratique du Congo_P2
-Rï¿½publique Dï¿½mocratique du Congo_D2
-Rï¿½publique Dï¿½mocratique du Congo_C2
+République Démocratique du Congo_P2
+République Démocratique du Congo_D2
+République Démocratique du Congo_C2
 Ukraine_P2
 Ukraine_D2
 Ukraine_C2
@@ -109,9 +109,9 @@ Pays-Bas_C2
 Pologne_P2
 Pologne_D2
 Pologne_C2
-Rï¿½publique du Congo_P2
-Rï¿½publique du Congo_D2
-Rï¿½publique du Congo_C2
+République du Congo_P2
+République du Congo_D2
+République du Congo_C2
 Danemark_P2
 Danemark_D2
 Danemark_C2
@@ -124,9 +124,9 @@ Autriche_C2
 Arabie Saoudite_P2
 Arabie Saoudite_D2
 Arabie Saoudite_C2
-Pï¿½rou_P2
-Pï¿½rou_D2
-Pï¿½rou_C2
+Pérou_P2
+Pérou_D2
+Pérou_C2
 Cuba_P2
 Cuba_D2
 Cuba_C2
@@ -142,9 +142,9 @@ Colombie_C2
 Luxembourg_P2
 Luxembourg_D2
 Luxembourg_C2
-Nouvelle-Zï¿½lande_P2
-Nouvelle-Zï¿½lande_D2
-Nouvelle-Zï¿½lande_C2
+Nouvelle-Zélande_P2
+Nouvelle-Zélande_D2
+Nouvelle-Zélande_C2
 Roumanie_P2
 Roumanie_D2
 Roumanie_C2
@@ -160,39 +160,39 @@ Estonie_C2
 Irak_P2
 Irak_D2
 Irak_C2
-Israï¿½l_P2
-Israï¿½l_D2
-Israï¿½l_C2
+Israël_P2
+Israël_D2
+Israël_C2
 Lettonie_P2
 Lettonie_D2
 Lettonie_C2
 Uruguay_P2
 Uruguay_D2
 Uruguay_C2
-Indonï¿½sie_P2
-Indonï¿½sie_D2
-Indonï¿½sie_C2
+Indonésie_P2
+Indonésie_D2
+Indonésie_C2
 Hongrie_P2
 Hongrie_D2
 Hongrie_C2
 Mali_P2
 Mali_D2
 Mali_C2
-Thaï¿½lande_P2
-Thaï¿½lande_D2
-Thaï¿½lande_C2
+Thaïlande_P2
+Thaïlande_D2
+Thaïlande_C2
 Pakistan_P2
 Pakistan_D2
 Pakistan_C2
-Sï¿½nï¿½gal_P2
-Sï¿½nï¿½gal_D2
-Sï¿½nï¿½gal_C2
+Sénégal_P2
+Sénégal_D2
+Sénégal_C2
 Niger_P2
 Niger_D2
 Niger_C2
-Biï¿½lorussie_P2
-Biï¿½lorussie_D2
-Biï¿½lorussie_C2
+Biélorussie_P2
+Biélorussie_D2
+Biélorussie_C2
 Bolivie_P2
 Bolivie_D2
 Bolivie_C2
@@ -205,15 +205,15 @@ Venezuela_C2
 Albanie_P2
 Albanie_D2
 Albanie_C2
-Viï¿½t Nam_P2
-Viï¿½t Nam_D2
-Viï¿½t Nam_C2
-ï¿½quateur_P2
-ï¿½quateur_D2
-ï¿½quateur_C2
-Rï¿½publique Tchï¿½que_P2
-Rï¿½publique Tchï¿½que_D2
-Rï¿½publique Tchï¿½que_C2
+Viêt Nam_P2
+Viêt Nam_D2
+Viêt Nam_C2
+Équateur_P2
+Équateur_D2
+Équateur_C2
+République Tchèque_P2
+République Tchèque_D2
+République Tchèque_C2
 Afghanistan_P2
 Afghanistan_D2
 Afghanistan_C2
@@ -232,30 +232,30 @@ Bulgarie_C2
 Soudan_P2
 Soudan_D2
 Soudan_C2
-Slovï¿½nie_P2
-Slovï¿½nie_D2
-Slovï¿½nie_C2
-Cï¿½te d'Ivoire_P2
-Cï¿½te d'Ivoire_D2
-Cï¿½te d'Ivoire_C2
+Slovénie_P2
+Slovénie_D2
+Slovénie_C2
+Côte d'Ivoire_P2
+Côte d'Ivoire_D2
+Côte d'Ivoire_C2
 Nigeria_P2
 Nigeria_D2
 Nigeria_C2
 Syrie_P2
 Syrie_D2
 Syrie_C2
-Guinï¿½e_P2
-Guinï¿½e_D2
-Guinï¿½e_C2
+Guinée_P2
+Guinée_D2
+Guinée_C2
 Serbie_P2
 Serbie_D2
 Serbie_C2
 Chypre_P2
 Chypre_D2
 Chypre_C2
-ï¿½thiopie_P2
-ï¿½thiopie_D2
-ï¿½thiopie_C2
+Éthiopie_P2
+Éthiopie_D2
+Éthiopie_C2
 Liban_P2
 Liban_D2
 Liban_C2
@@ -277,18 +277,18 @@ Monaco_C2
 Qatar_P2
 Qatar_D2
 Qatar_C2
-Yï¿½men_P2
-Yï¿½men_D2
-Yï¿½men_C2
+Yémen_P2
+Yémen_D2
+Yémen_C2
 Andorre_P2
 Andorre_D2
 Andorre_C2
-ï¿½mirats Arabes Unis_P2
-ï¿½mirats Arabes Unis_D2
-ï¿½mirats Arabes Unis_C2
-Haï¿½ti_P2
-Haï¿½ti_D2
-Haï¿½ti_C2
+Émirats Arabes Unis_P2
+Émirats Arabes Unis_D2
+Émirats Arabes Unis_C2
+Haïti_P2
+Haïti_D2
+Haïti_C2
 Laos_P2
 Laos_D2
 Laos_C2
@@ -298,24 +298,24 @@ Philippines_C2
 Kenya_P2
 Kenya_D2
 Kenya_C2
-Ouzbï¿½kistan_P2
-Ouzbï¿½kistan_D2
-Ouzbï¿½kistan_C2
+Ouzbékistan_P2
+Ouzbékistan_D2
+Ouzbékistan_C2
 Cambodge_P2
 Cambodge_D2
 Cambodge_C2
-Macï¿½doine du Nord_P2
-Macï¿½doine du Nord_D2
-Macï¿½doine du Nord_C2
-Nï¿½pal_P2
-Nï¿½pal_D2
-Nï¿½pal_C2
+Macédoine du Nord_P2
+Macédoine du Nord_D2
+Macédoine du Nord_C2
+Népal_P2
+Népal_D2
+Népal_C2
 Vatican_P2
 Vatican_D2
 Vatican_C2
-Bosnie-Herzï¿½govine_P2
-Bosnie-Herzï¿½govine_D2
-Bosnie-Herzï¿½govine_C2
+Bosnie-Herzégovine_P2
+Bosnie-Herzégovine_D2
+Bosnie-Herzégovine_C2
 Costa Rica_P2
 Costa Rica_D2
 Costa Rica_C2
@@ -328,21 +328,21 @@ Jordanie_C2
 Moldavie_P2
 Moldavie_D2
 Moldavie_C2
-Montï¿½nï¿½gro_P2
-Montï¿½nï¿½gro_D2
-Montï¿½nï¿½gro_C2
+Monténégro_P2
+Monténégro_D2
+Monténégro_C2
 Zimbabwe_P2
 Zimbabwe_D2
 Zimbabwe_C2
 Sri Lanka_P2
 Sri Lanka_D2
 Sri Lanka_C2
-Armï¿½nie_P2
-Armï¿½nie_D2
-Armï¿½nie_C2
-Jamaï¿½que_P2
-Jamaï¿½que_D2
-Jamaï¿½que_C2
+Arménie_P2
+Arménie_D2
+Arménie_C2
+Jamaïque_P2
+Jamaïque_D2
+Jamaïque_C2
 Malaisie_P2
 Malaisie_D2
 Malaisie_C2
@@ -352,18 +352,18 @@ Angola_C2
 Kosovo_P2
 Kosovo_D2
 Kosovo_C2
-Rï¿½publique Dominicaine_P2
-Rï¿½publique Dominicaine_D2
-Rï¿½publique Dominicaine_C2
+République Dominicaine_P2
+République Dominicaine_D2
+République Dominicaine_C2
 Togo_P2
 Togo_D2
 Togo_C2
 Tchad_P2
 Tchad_D2
 Tchad_C2
-Turkmï¿½nistan_P2
-Turkmï¿½nistan_D2
-Turkmï¿½nistan_C2
+Turkménistan_P2
+Turkménistan_D2
+Turkménistan_C2
 Oman_P2
 Oman_D2
 Oman_C2
@@ -376,27 +376,27 @@ Guatemala_C2
 Guyana_P2
 Guyana_D2
 Guyana_C2
-Taï¿½wan_P2
-Taï¿½wan_D2
-Taï¿½wan_C2
+Taïwan_P2
+Taïwan_D2
+Taïwan_C2
 Bangladesh_P2
 Bangladesh_D2
 Bangladesh_C2
 Cap-Vert_P2
 Cap-Vert_D2
 Cap-Vert_C2
-Gï¿½orgie_P2
-Gï¿½orgie_D2
-Gï¿½orgie_C2
+Géorgie_P2
+Géorgie_D2
+Géorgie_C2
 Honduras_P2
 Honduras_D2
 Honduras_C2
-Bï¿½nin_P2
-Bï¿½nin_D2
-Bï¿½nin_C2
-Papouasie-Nouvelle-Guinï¿½e_P2
-Papouasie-Nouvelle-Guinï¿½e_D2
-Papouasie-Nouvelle-Guinï¿½e_C2
+Bénin_P2
+Bénin_D2
+Bénin_C2
+Papouasie-Nouvelle-Guinée_P2
+Papouasie-Nouvelle-Guinée_D2
+Papouasie-Nouvelle-Guinée_C2
 Birmanie_P2
 Birmanie_D2
 Birmanie_C2
@@ -430,9 +430,9 @@ Nicaragua_C2
 Rwanda_P2
 Rwanda_D2
 Rwanda_C2
-Azerbaï¿½djan_P2
-Azerbaï¿½djan_D2
-Azerbaï¿½djan_C2
+Azerbaïdjan_P2
+Azerbaïdjan_D2
+Azerbaïdjan_C2
 Liechtenstein_P2
 Liechtenstein_D2
 Liechtenstein_C2
@@ -442,27 +442,27 @@ Saint-Marin_C2
 Singapour_P2
 Singapour_D2
 Singapour_C2
-ï¿½rythrï¿½e_P2
-ï¿½rythrï¿½e_D2
-ï¿½rythrï¿½e_C2
+Érythrée_P2
+Érythrée_D2
+Érythrée_C2
 Bahamas_P2
 Bahamas_D2
 Bahamas_C2
 Fidji_P2
 Fidji_D2
 Fidji_C2
-Rï¿½publique Centrafricaine_P2
-Rï¿½publique Centrafricaine_D2
-Rï¿½publique Centrafricaine_C2
+République Centrafricaine_P2
+République Centrafricaine_D2
+République Centrafricaine_C2
 Salvador_P2
 Salvador_D2
 Salvador_C2
 Maurice_P2
 Maurice_D2
 Maurice_C2
-Guinï¿½e ï¿½quatoriale_P2
-Guinï¿½e ï¿½quatoriale_D2
-Guinï¿½e ï¿½quatoriale_C2
+Guinée Équatoriale_P2
+Guinée Équatoriale_D2
+Guinée Équatoriale_C2
 Ouganda_P2
 Ouganda_D2
 Ouganda_C2
@@ -475,18 +475,18 @@ Bhoutan_C2
 Botswana_P2
 Botswana_D2
 Botswana_C2
-Koweï¿½t_P2
-Koweï¿½t_D2
-Koweï¿½t_C2
+Koweït_P2
+Koweït_D2
+Koweït_C2
 Comores_P2
 Comores_D2
 Comores_C2
 Djibouti_P2
 Djibouti_D2
 Djibouti_C2
-Guinï¿½e-Bissau_P2
-Guinï¿½e-Bissau_D2
-Guinï¿½e-Bissau_C2
+Guinée-Bissau_P2
+Guinée-Bissau_D2
+Guinée-Bissau_C2
 Lesotho_P2
 Lesotho_D2
 Lesotho_C2
@@ -523,39 +523,39 @@ Malawi_C2
 Eswatini_P2
 Eswatini_D2
 Eswatini_C2
-Bahreï¿½n_P2
-Bahreï¿½n_D2
-Bahreï¿½n_C2
+Bahreïn_P2
+Bahreïn_D2
+Bahreïn_C2
 Barbade_P2
 Barbade_D2
 Barbade_C2
 Sainte-Lucie_P2
 Sainte-Lucie_D2
 Sainte-Lucie_C2
-ï¿½tats Fï¿½dï¿½rï¿½s de Micronï¿½sie_P2
-ï¿½tats Fï¿½dï¿½rï¿½s de Micronï¿½sie_D2
-ï¿½tats Fï¿½dï¿½rï¿½s de Micronï¿½sie_C2
-Trinitï¿½-et-Tobago_P2
-Trinitï¿½-et-Tobago_D2
-Trinitï¿½-et-Tobago_C2
+États Fédérés de Micronésie_P2
+États Fédérés de Micronésie_D2
+États Fédérés de Micronésie_C2
+Trinité-et-Tobago_P2
+Trinité-et-Tobago_D2
+Trinité-et-Tobago_C2
 Brunei_P2
 Brunei_D2
 Brunei_C2
 Grenade_P2
 Grenade_D2
 Grenade_C2
-ï¿½les Marshall_P2
-ï¿½les Marshall_D2
-ï¿½les Marshall_C2
+Îles Marshall_P2
+Îles Marshall_D2
+Îles Marshall_C2
 Saint-Vincent-et-les-Grenadines_P2
 Saint-Vincent-et-les-Grenadines_D2
 Saint-Vincent-et-les-Grenadines_C2
 Tonga_P2
 Tonga_D2
 Tonga_C2
-ï¿½les Salomon_P2
-ï¿½les Salomon_D2
-ï¿½les Salomon_C2
+Îles Salomon_P2
+Îles Salomon_D2
+Îles Salomon_C2
 Vanuatu_P2
 Vanuatu_D2
 Vanuatu_C2
@@ -565,12 +565,12 @@ Antigua-et-Barbuda_C2
 Samoa_P2
 Samoa_D2
 Samoa_C2
-Sao Tomï¿½-et-Principe_P2
-Sao Tomï¿½-et-Principe_D2
-Sao Tomï¿½-et-Principe_C2
-Saint-Christophe- et-Niï¿½vï¿½s_P2
-Saint-Christophe- et-Niï¿½vï¿½s_D2
-Saint-Christophe- et-Niï¿½vï¿½s_C2
+Sao Tomé-et-Principe_P2
+Sao Tomé-et-Principe_D2
+Sao Tomé-et-Principe_C2
+Saint-Christophe- et-Niévès_P2
+Saint-Christophe- et-Niévès_D2
+Saint-Christophe- et-Niévès_C2
 Timor Oriental_P2
 Timor Oriental_D2
 Timor Oriental_C2
