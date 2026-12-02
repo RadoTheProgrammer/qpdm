@@ -46,6 +46,36 @@ world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 
 highlight = None
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
+
+MICROSTATES = {"Andorre", "Monaco"}
+
+
+def plot_world(ax):
+	world.plot(ax=ax)
+	microstates = world[world["name_fr"].isin(MICROSTATES)]
+	microstates.boundary.plot(
+		ax=ax,
+		color="#ff6b35",
+		linewidth=2.5,
+		zorder=4,
+	)
+
+
+def country_at_point(point):
+	candidates = world[world.geometry.covers(point)]
+	if candidates.empty:
+		return candidates
+
+	index = min(
+		candidates.index,
+		key=lambda item: (
+			world.at[item, "name_fr"] not in MICROSTATES,
+			world.at[item, "geometry"].area,
+		),
+	)
+	return world.loc[[index]]
+
+
 def order_cards(deck:rrsr.Deck):
     
     with open(ASSET_DIR / "cards_order.txt", "r", errors="replace") as f:
@@ -75,7 +105,7 @@ def on_mouse_move(event):
 
 	point = Point(event.xdata, event.ydata)
 	#hovered = world[world.geometry.apply(lambda geometry: geometry.covers(point))]
-	hovered = world[world.geometry.contains(point)]
+	hovered = country_at_point(point)
 	if not hovered.empty:
 		highlight = hovered.plot(
 			ax=ax,
@@ -214,9 +244,12 @@ def flag_image_path(country: str) -> Path:
 order_cards(deck)
 
 while True:
-    card = deck.pick()
+    card,status = deck.pick()
+
+
     print("\n"*20)
     print(deck.status_overview())
+    print(status)
     if isinstance(card, rrsr.Wait):
         input_with_quit(f"Wait for {card.duration} until {card.until}")
     elif card is rrsr.FINISHED:
@@ -225,6 +258,7 @@ while True:
     else:
         assert isinstance(card, pd.Series)
         card_name:str = card.name # type: ignore
+        #card_name = "Andorre_P2" # DEBUG
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
         #mode = "D2"
@@ -234,7 +268,7 @@ while True:
 
             fig, ax = plt.subplots()
 
-            world.plot(ax=ax)
+            plot_world(ax)
             country = world[world["name_fr"] == pays]
 
             country.plot(ax=ax, color="red", alpha=0.5)
@@ -263,7 +297,7 @@ while True:
 
             fig, ax = plt.subplots()
 
-            world.plot(ax=ax)
+            plot_world(ax)
             country = world[world["name_fr"] == pays]
             pass
             ax.set_aspect("equal", adjustable="box")
@@ -272,7 +306,7 @@ while True:
             def select_country(event):
                 global hovered
                 point = Point(event.xdata, event.ydata)
-                hovered = world[world.geometry.contains(point)]
+                hovered = country_at_point(point)
                 if not hovered.empty:
                     plt.close(fig)
 
@@ -287,7 +321,7 @@ while True:
                 print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
                 
                 fig, ax = plt.subplots()
-                world.plot(ax=ax)
+                plot_world(ax)
                 country.plot(ax=ax, color="red", alpha=0.5, aspect=None)
                 ax.set_aspect("equal", adjustable="box")
                 zoom_to_country(ax, country)
