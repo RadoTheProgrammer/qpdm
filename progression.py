@@ -21,8 +21,11 @@ learned = deck.reviewing
 
 n_learned = len(learned)
 total = len(deck.cards)
+deadline = "17-12-2026"
 print(f"{n_learned}/{total} cards learned ({n_learned/total*100:.2f}%), remaining {total-n_learned} cards to learn ({(total-n_learned)/total*100:.2f}%)")
-
+remaining = total-n_learned
+days_left = (pd.to_datetime(deadline, format='%d-%m-%Y')-pd.Timestamp.now()).days
+print(f"Remaining cards to learn: {remaining}, deadline: {deadline}, days left: {days_left}, cards/day: {remaining/days_left:.2f}")
 print(len(learned.index[~learned.index.isin(just_reviewing.index)]))
 
 

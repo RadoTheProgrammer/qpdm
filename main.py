@@ -1,4 +1,5 @@
 import rrsr
+print(rrsr.__file__)
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
@@ -34,7 +35,7 @@ DATA_DIR = user_data_path(
 
 print(DATA_DIR)
 DECK_DIR = DATA_DIR/"deck"
-
+print(DECK_DIR)
 N_CHOIX_DRAPEAUX = 16
 
 QUIT_ANSWER = "quit"
@@ -47,7 +48,7 @@ world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 highlight = None
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
 
-MICROSTATES = {"Andorre", "Monaco"}
+MICROSTATES = {"Andorre", "Monaco","Vatican"}
 
 
 def plot_world(ax):
