@@ -262,7 +262,7 @@ while True:
         #card_name = "Andorre_P2" # DEBUG
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-        #mode = "D2"
+        mode = "P2"
         #mode = "P1"
         if mode=="P1": # place sur la carte -> nom
             print("Quel est le nom de ce pays ?")
@@ -326,6 +326,28 @@ while True:
                 country.plot(ax=ax, color="red", alpha=0.5, aspect=None)
                 ax.set_aspect("equal", adjustable="box")
                 zoom_to_country(ax, country)
+                country_name = fig.text(0.5, 0.98, "", ha="center", color="white")
+
+                def show_country_name(event):
+                    if (
+                        event.inaxes != ax
+                        or event.xdata is None
+                        or event.ydata is None
+                    ):
+                        country_name.set_text("")
+                    else:
+                        hovered_country = country_at_point(
+                            Point(event.xdata, event.ydata)
+                        )
+                        name = (
+                            hovered_country["name_fr"].iloc[0]
+                            if not hovered_country.empty
+                            else ""
+                        )
+                        country_name.set_text(name)
+                    fig.canvas.draw_idle()
+
+                fig.canvas.mpl_connect("motion_notify_event", show_country_name)
                 enable_map_navigation(fig, ax)
                 plt.show()
                 ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
@@ -369,8 +391,18 @@ while True:
                     choice_ax.set_title(str(i))
                     choice_ax.axis("off")
 
+                flag_name = fig.text(0.5, 0.98, "", ha="center", color="white")
                 selected = {"country": ""}
                 answered = {"incorrect": False}
+
+                def show_flag_name(event):
+                    if not answered["incorrect"]:
+                        return
+                    if event.inaxes in choice_axes:
+                        flag_name.set_text(choices[choice_axes.index(event.inaxes)])
+                    else:
+                        flag_name.set_text("")
+                    fig.canvas.draw_idle()
 
                 def select_flag(event):
                     global rating
@@ -403,6 +435,7 @@ while True:
                         print("Le drapeau correct est encadré en vert. Clique pour continuer.")
 
                 fig.canvas.mpl_connect("button_press_event", select_flag)
+                fig.canvas.mpl_connect("motion_notify_event", show_flag_name)
                 plt.show()
                 ratings(confirm_rating(rating,ratings))
 
