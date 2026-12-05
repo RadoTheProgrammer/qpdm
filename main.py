@@ -45,7 +45,6 @@ if not os.path.exists(DECK_DIR):
 deck = rrsr.Deck(DECK_DIR)
 world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 
-highlight = None
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
 
 MICROSTATES = {"Andorre", "Monaco","Vatican"}
@@ -94,36 +93,12 @@ def order_cards(deck:rrsr.Deck):
     deck.cards = deck.cards.loc[order]
 
     print(deck.new)
-def on_mouse_move(event):
-	global highlight,hovered
-
-	if event.inaxes != ax or event.xdata is None or event.ydata is None:
-		return
-
-	if highlight is not None:
-		highlight.remove()
-		highlight = None
-
-	point = Point(event.xdata, event.ydata)
-	#hovered = world[world.geometry.apply(lambda geometry: geometry.covers(point))]
-	hovered = country_at_point(point)
-	if not hovered.empty:
-		highlight = hovered.plot(
-			ax=ax,
-			facecolor="yellow",
-			edgecolor="black",
-			linewidth=1.5,
-			alpha=0.7,
-			zorder=3,
-		).collections[-1]
-		ax.set_aspect("equal", adjustable="box")
-	fig.canvas.draw_idle()
-
 def enable_map_navigation(fig, ax, on_click=None):
 	drag_start = None
 	start_xlim = None
 	start_ylim = None
 	is_dragging = False
+	hover_highlight = None
 
 	def on_press(event):
 		nonlocal drag_start, start_xlim, start_ylim, is_dragging
@@ -135,9 +110,26 @@ def enable_map_navigation(fig, ax, on_click=None):
 		is_dragging = False
 
 	def on_motion(event):
-		nonlocal is_dragging
+		nonlocal is_dragging, hover_highlight
 		if drag_start is None or start_xlim is None or start_ylim is None:
-			on_mouse_move(event)
+			if event.inaxes != ax or event.xdata is None or event.ydata is None:
+				return
+			if hover_highlight is not None:
+				hover_highlight.remove()
+				hover_highlight = None
+
+			hovered = country_at_point(Point(event.xdata, event.ydata))
+			if not hovered.empty:
+				hover_highlight = hovered.plot(
+					ax=ax,
+					facecolor="yellow",
+					edgecolor="black",
+					linewidth=1.5,
+					alpha=0.7,
+					zorder=3,
+				).collections[-1]
+				ax.set_aspect("equal", adjustable="box")
+			fig.canvas.draw_idle()
 			return
 		if event.x is None or event.y is None:
 			return
@@ -242,6 +234,218 @@ def flag_image_path(country: str) -> Path:
         raise ValueError(f"No flag image configured for {country}")
     return ASSET_DIR / "drapeaux" / str(filename)
 
+
+def play_p1(pays, rate_card):
+    print("Quel est le nom de ce pays ?")
+
+    fig, ax = plt.subplots()
+    plot_world(ax)
+    country = world[world["name_fr"] == pays]
+    country.plot(ax=ax, color="red", alpha=0.5)
+    ax.set_aspect("equal", adjustable="box")
+    zoom_to_country(ax, country)
+    enable_map_navigation(fig, ax)
+    plt.show()
+
+    answer = input_with_quit("Réponse : ")
+    if answer == pays:
+        print("Correct!")
+        rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
+    else:
+        print(f"Incorrect! La bonne réponse est {pays}.")
+        rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
+
+
+def play_p2(pays, rate_card):
+    print(f"Où se trouve {pays} ?")
+    country = world[world["name_fr"] == pays]
+    fig, ax = plt.subplots()
+    plot_world(ax)
+    ax.set_aspect("equal", adjustable="box")
+    selected_country = {"name": None}
+
+    def select_country(event):
+        if event.xdata is None or event.ydata is None:
+            return
+        hovered = country_at_point(Point(event.xdata, event.ydata))
+        if not hovered.empty:
+            selected_country["name"] = hovered["name_fr"].iloc[0]
+            plt.close(fig)
+
+    enable_map_navigation(fig, ax, select_country)
+    plt.show()
+    plt.close(fig)
+
+    if selected_country["name"] == pays:
+        print("Correct!")
+        rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
+    else:
+        print(f"Incorrect! Tu as sélectionné {selected_country['name']}")
+
+        fig, ax = plt.subplots()
+        plot_world(ax)
+        country.plot(ax=ax, color="red", alpha=0.5, aspect=None)
+        ax.set_aspect("equal", adjustable="box")
+        zoom_to_country(ax, country)
+        country_name = fig.text(0.5, 0.98, "", ha="center", color="white")
+
+        def show_country_name(event):
+            if (
+                event.inaxes != ax
+                or event.xdata is None
+                or event.ydata is None
+            ):
+                country_name.set_text("")
+            else:
+                hovered_country = country_at_point(
+                    Point(event.xdata, event.ydata)
+                )
+                name = (
+                    hovered_country["name_fr"].iloc[0]
+                    if not hovered_country.empty
+                    else ""
+                )
+                country_name.set_text(name)
+            fig.canvas.draw_idle()
+
+        fig.canvas.mpl_connect("motion_notify_event", show_country_name)
+        enable_map_navigation(fig, ax)
+        plt.show()
+        rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
+        plt.close(fig)
+
+
+def play_d1(pays, rate_card):
+    print("Nom de ce pays?")
+    image = Image.open(flag_image_path(pays))
+    _, ax = plt.subplots()
+    ax.imshow(image)
+    ax.axis("off")
+    plt.show()
+
+    answer = input_with_quit("")
+    if answer == pays:
+        print("Correct")
+        rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
+    else:
+        print(f"Incorrect: {pays}")
+        rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
+
+
+def play_d2(pays, rate_card):
+    if N_CHOIX_DRAPEAUX:
+        print(f"Choisis le drapeau de {pays} :")
+
+        choices = random_flag_choices(pays)
+        columns = min(5, len(choices))
+        rows = (len(choices) + columns - 1) // columns
+        fig, axes = plt.subplots(
+            rows, columns,
+            figsize=(2.2 * columns, 2 * rows),
+            squeeze=False,
+        )
+        choice_axes = list(axes.flat[:len(choices)])
+        for unused_ax in axes.flat[len(choices):]:
+            unused_ax.axis("off")
+
+        for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
+            choice_ax.imshow(Image.open(flag_image_path(country)))
+            choice_ax.set_title(str(i))
+            choice_ax.axis("off")
+
+        flag_name = fig.text(0.5, 0.98, "", ha="center", color="white")
+        selected = {"country": ""}
+        answered = {"incorrect": False}
+        rating = rrsr.RATING_AGAIN
+
+        def show_flag_name(event):
+            if not answered["incorrect"]:
+                return
+            if event.inaxes in choice_axes:
+                flag_name.set_text(choices[choice_axes.index(event.inaxes)])
+            else:
+                flag_name.set_text("")
+            fig.canvas.draw_idle()
+
+        def select_flag(event):
+            nonlocal rating
+            if answered["incorrect"]:
+                plt.close(fig)
+                return
+            if event.inaxes in choice_axes:
+                index = choice_axes.index(event.inaxes)
+                selected["country"] = choices[index]
+            if selected["country"] == pays:
+                print("Correct")
+                rating = rrsr.RATING_GOOD
+                plt.close(fig)
+            else:
+                print(f"Incorrect: {pays}")
+                rating = rrsr.RATING_AGAIN
+                correct_ax = choice_axes[choices.index(pays)]
+                correct_ax.set_title(f"{choices.index(pays) + 1} ✓ Correct")
+                correct_ax.add_patch(Rectangle(
+                    (0, 0), 1, 1,
+                    transform=correct_ax.transAxes,
+                    fill=False,
+                    edgecolor="lime",
+                    linewidth=5,
+                    zorder=10,
+                    clip_on=False,
+                ))
+                answered["incorrect"] = True
+                fig.canvas.draw_idle()
+                print("Le drapeau correct est encadré en vert. Clique pour continuer.")
+
+        fig.canvas.mpl_connect("button_press_event", select_flag)
+        fig.canvas.mpl_connect("motion_notify_event", show_flag_name)
+        plt.show()
+        rate_card(confirm_rating(rating, rate_card))
+    else:
+        input_with_quit(f"Drapeau de {pays}?")
+        image = Image.open(flag_image_path(pays))
+        fig, ax = plt.subplots()
+        ax.imshow(image)
+        ax.axis("off")
+        plt.show()
+        rating = input_with_quit(
+            f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, "
+            f"{rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{rate_card}"
+        )
+        rate_card(int(rating))
+
+
+def play_c1(pays, rate_card):
+    capitale = df.at[pays, "Capitale"]
+    answer = input_with_quit(f"Pays avec comme capitale {capitale}?")
+    if answer == pays:
+        print("Correct")
+        rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
+    else:
+        print(f"Incorrect: {pays}")
+        rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
+
+
+def play_c2(pays, rate_card):
+    capitale = df.at[pays, "Capitale"]
+    answer = input_with_quit(f"Capitale de {pays}?")
+    if answer == capitale:
+        print("Correct")
+        rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
+    else:
+        print(f"Incorrect: {capitale}")
+        rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
+
+
+MODE_HANDLERS = {
+    "P1": play_p1,
+    "P2": play_p2,
+    "D1": play_d1,
+    "D2": play_d2,
+    "C1": play_c1,
+    "C2": play_c2,
+}
+
 order_cards(deck)
 
 while True:
@@ -262,211 +466,11 @@ while True:
         #card_name = "Andorre_P2" # DEBUG
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-        mode = "P2"
+        #mode = "P2"
         #mode = "P1"
-        if mode=="P1": # place sur la carte -> nom
-            print("Quel est le nom de ce pays ?")
-
-            fig, ax = plt.subplots()
-
-            plot_world(ax)
-            country = world[world["name_fr"] == pays]
-
-            country.plot(ax=ax, color="red", alpha=0.5)
-            ax.set_aspect("equal", adjustable="box")
-            zoom_to_country(ax, country)
-            enable_map_navigation(fig, ax)
-            plt.show()
-
-            
-            answer = input_with_quit("Réponse : ")
-
-            if answer==pays:
-                print("Correct!")
-                ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-            else:
-                print(f"Incorrect! La bonne réponse est {pays}.")
-                ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
-                
-                user_country = world[world["name_fr"] == answer]
-
-
-        elif mode=="P2": # nom -> place sur la carte
-            print(f"Où se trouve {pays} ?")
-            country = world[world["name_fr"] == pays]
-
-
-            fig, ax = plt.subplots()
-
-            plot_world(ax)
-            country = world[world["name_fr"] == pays]
-            pass
-            ax.set_aspect("equal", adjustable="box")
-            hovered = pd.DataFrame()
-
-            def select_country(event):
-                global hovered
-                point = Point(event.xdata, event.ydata)
-                hovered = country_at_point(point)
-                if not hovered.empty:
-                    plt.close(fig)
-
-            enable_map_navigation(fig, ax, select_country)
-            plt.show() #proper way to quit
-
-            plt.close(fig)
-            if hovered["name_fr"].iloc[0] == pays:
-                print("Correct!")
-                ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-            else:
-                print(f"Incorrect! Tu as sélectionné {hovered['name_fr'].values[0]}")
-                
-                fig, ax = plt.subplots()
-                plot_world(ax)
-                country.plot(ax=ax, color="red", alpha=0.5, aspect=None)
-                ax.set_aspect("equal", adjustable="box")
-                zoom_to_country(ax, country)
-                country_name = fig.text(0.5, 0.98, "", ha="center", color="white")
-
-                def show_country_name(event):
-                    if (
-                        event.inaxes != ax
-                        or event.xdata is None
-                        or event.ydata is None
-                    ):
-                        country_name.set_text("")
-                    else:
-                        hovered_country = country_at_point(
-                            Point(event.xdata, event.ydata)
-                        )
-                        name = (
-                            hovered_country["name_fr"].iloc[0]
-                            if not hovered_country.empty
-                            else ""
-                        )
-                        country_name.set_text(name)
-                    fig.canvas.draw_idle()
-
-                fig.canvas.mpl_connect("motion_notify_event", show_country_name)
-                enable_map_navigation(fig, ax)
-                plt.show()
-                ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
-            plt.close(fig)
-
-            #answer = input_with_quit("Réponse : ")
-        elif mode=="D1": # drapeau -> nom
-            print("Nom de ce pays?")
-            file = flag_image_path(pays)
-            image = Image.open(file)
-            fig, ax = plt.subplots()
-            ax.imshow(image)
-            ax.axis("off")
-            plt.show()
-            answer = input_with_quit("")
-            if answer == pays:
-                    print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-            else:
-                    print(f"Incorrect: {pays}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
-        elif mode=="D2": # nom -> drapeau
-            if N_CHOIX_DRAPEAUX:
-                print(f"Choisis le drapeau de {pays} :")
-                
-                choices = random_flag_choices(pays)
-                columns = min(5, len(choices))
-                rows = (len(choices) + columns - 1) // columns
-                fig, axes = plt.subplots(
-                    rows, columns,
-                    figsize=(2.2 * columns, 2 * rows),
-                    squeeze=False,
-                )
-                choice_axes = list(axes.flat[:len(choices)])
-                for unused_ax in axes.flat[len(choices):]:
-                    unused_ax.axis("off")
-
-                for i, (country, choice_ax) in enumerate(zip(choices, choice_axes), 1):
-                    file = flag_image_path(country)
-                    choice_ax.imshow(Image.open(file))
-                    choice_ax.set_title(str(i))
-                    choice_ax.axis("off")
-
-                flag_name = fig.text(0.5, 0.98, "", ha="center", color="white")
-                selected = {"country": ""}
-                answered = {"incorrect": False}
-
-                def show_flag_name(event):
-                    if not answered["incorrect"]:
-                        return
-                    if event.inaxes in choice_axes:
-                        flag_name.set_text(choices[choice_axes.index(event.inaxes)])
-                    else:
-                        flag_name.set_text("")
-                    fig.canvas.draw_idle()
-
-                def select_flag(event):
-                    global rating
-                    if answered["incorrect"]:
-                        plt.close(fig)
-                        return
-                    if event.inaxes in choice_axes:
-                        index = choice_axes.index(event.inaxes)
-                        selected["country"] = choices[index]
-                    if selected["country"] == pays:
-                        print("Correct")
-                        rating = rrsr.RATING_GOOD
-                        plt.close(fig)
-                    else:
-                        print(f"Incorrect: {pays}")
-                        rating = rrsr.RATING_AGAIN
-                        correct_ax = choice_axes[choices.index(pays)]
-                        correct_ax.set_title(f"{choices.index(pays) + 1} ✓ Correct")
-                        correct_ax.add_patch(Rectangle(
-                            (0, 0), 1, 1,
-                            transform=correct_ax.transAxes,
-                            fill=False,
-                            edgecolor="lime",
-                            linewidth=5,
-                            zorder=10,
-                            clip_on=False,
-                        ))
-                        answered["incorrect"] = True
-                        fig.canvas.draw_idle()
-                        print("Le drapeau correct est encadré en vert. Clique pour continuer.")
-
-                fig.canvas.mpl_connect("button_press_event", select_flag)
-                fig.canvas.mpl_connect("motion_notify_event", show_flag_name)
-                plt.show()
-                ratings(confirm_rating(rating,ratings))
-
-            else:
-                input_with_quit(f"Drapeau de {pays}?")
-                file = flag_image_path(pays)
-                image = Image.open(file)
-                fig, ax = plt.subplots()
-                ax.imshow(image)
-                ax.axis("off")
-                plt.show()
-                r = input_with_quit(f"Rating? ({rrsr.RATING_AGAIN}:again, {rrsr.RATING_HARD}:hard, {rrsr.RATING_GOOD}:good, {rrsr.RATING_EASY}:easy)\n{ratings}")
-                ratings(int(r))
-
-        elif mode=="C1": # capitale -> nom
-            capitale = df.at[pays,"Capitale"]
-            answer = input_with_quit(f"Pays avec comme capitale {capitale}?")
-            if answer == pays:
-                    print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-            else:
-                    print(f"Incorrect: {pays}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
-
-        elif mode=="C2": # nom -> capitale
-            capitale = df.at[pays,"Capitale"]
-            answer = input_with_quit(f"Capitale de {pays}?")
-            if answer == capitale:
-                    print("Correct")
-                    ratings(confirm_rating(rrsr.RATING_GOOD,ratings))
-            else:
-                    print(f"Incorrect: {capitale}")
-                    ratings(confirm_rating(rrsr.RATING_AGAIN,ratings))
+        try:
+            play_mode = MODE_HANDLERS[mode]
+        except KeyError:
+            raise ValueError(f"Unknown card mode: {mode}") from None
+        play_mode(pays, ratings)
     pass
