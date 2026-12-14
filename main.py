@@ -47,7 +47,7 @@ world = gpd.read_file(ASSET_DIR / "custom.geo.json")
 
 df = pd.read_csv(ASSET_DIR / "data.csv", index_col=0)
 
-MICROSTATES = {"Andorre", "Monaco","Vatican"}
+MICROSTATES = {"Andorre", "Monaco","Vatican","Saint-Marin"}
 
 
 def plot_world(ax):
@@ -78,7 +78,7 @@ def country_at_point(point):
 
 def order_cards(deck:rrsr.Deck):
     
-    with open(ASSET_DIR / "cards_order.txt", "r", errors="replace") as f:
+    with open(ASSET_DIR / "cards_order.txt", "r", encoding="UTF8") as f:
         order_names = [
             line.strip()
             for line in f
