@@ -1,5 +1,4 @@
 import rrsr
-from card_ordering import order_card_names
 print(rrsr.__file__)
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -85,15 +84,12 @@ def order_cards(deck:rrsr.Deck):
             for line in f
         ]
         
-    available_names = set(deck.cards.index)
-    missing_names = [name for name in order_names if name not in available_names]
-    if missing_names:
-        print(
-            f"Warning: {len(missing_names)} card name(s) in cards_order.txt "
-            "are not in the deck; keeping them out of the requested order."
-        )
-    order = order_card_names(deck.cards.index, order_names)
-    print(order)
+    order = list(deck.cards.index)
+    positions = list(range(len(order)))
+
+    for pos, label in zip(positions, order_names):
+        order[pos] = label
+    print(deck.cards.loc[order[0]])
     deck.cards = deck.cards.loc[order]
 
     print(deck.new)
