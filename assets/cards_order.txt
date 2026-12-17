@@ -94,9 +94,9 @@ Finlande_C2
 Madagascar_P2
 Madagascar_D1
 Madagascar_C2
-République démocratique du Congo_P2
-République démocratique du Congo_D1
-République démocratique du Congo_C2
+République Démocratique du Congo_P2
+République Démocratique du Congo_D1
+République Démocratique du Congo_C2
 Ukraine_P2
 Ukraine_D1
 Ukraine_C2
@@ -211,9 +211,9 @@ Viêt Nam_C2
 Équateur_P2
 Équateur_D1
 Équateur_C2
-République tchèque_P2
-République tchèque_D1
-République tchèque_C2
+République Tchèque_P2
+République Tchèque_D1
+République Tchèque_C2
 Afghanistan_P2
 Afghanistan_D1
 Afghanistan_C2
@@ -283,9 +283,9 @@ Yémen_C2
 Andorre_P2
 Andorre_D1
 Andorre_C2
-Émirats arabes unis_P2
-Émirats arabes unis_D1
-Émirats arabes unis_C2
+Émirats Arabes Unis_P2
+Émirats Arabes Unis_D1
+Émirats Arabes Unis_C2
 Haïti_P2
 Haïti_D1
 Haïti_C2
@@ -352,9 +352,9 @@ Angola_C2
 Kosovo_P2
 Kosovo_D1
 Kosovo_C2
-République dominicaine_P2
-République dominicaine_D1
-République dominicaine_C2
+République Dominicaine_P2
+République Dominicaine_D1
+République Dominicaine_C2
 Togo_P2
 Togo_D1
 Togo_C2
@@ -451,18 +451,18 @@ Bahamas_C2
 Fidji_P2
 Fidji_D1
 Fidji_C2
-République centrafricaine_P2
-République centrafricaine_D1
-République centrafricaine_C2
+République Centrafricaine_P2
+République Centrafricaine_D1
+République Centrafricaine_C2
 Salvador_P2
 Salvador_D1
 Salvador_C2
 Maurice_P2
 Maurice_D1
 Maurice_C2
-Guinée équatoriale_P2
-Guinée équatoriale_D1
-Guinée équatoriale_C2
+Guinée Équatoriale_P2
+Guinée Équatoriale_D1
+Guinée Équatoriale_C2
 Ouganda_P2
 Ouganda_D1
 Ouganda_C2
@@ -532,9 +532,9 @@ Barbade_C2
 Sainte-Lucie_P2
 Sainte-Lucie_D1
 Sainte-Lucie_C2
-États fédérés de Micronésie_P2
-États fédérés de Micronésie_D1
-États fédérés de Micronésie_C2
+États Fédérés de Micronésie_P2
+États Fédérés de Micronésie_D1
+États Fédérés de Micronésie_C2
 Trinité-et-Tobago_P2
 Trinité-et-Tobago_D1
 Trinité-et-Tobago_C2

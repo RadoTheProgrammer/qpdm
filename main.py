@@ -91,7 +91,9 @@ def order_cards(deck:rrsr.Deck):
         order[pos] = label
     print(deck.cards.loc[order[0]])
     deck.cards = deck.cards.loc[order]
-
+    print(order)
+    print(deck.cards)
+    print(deck.reviewing_now)
     print(deck.new)
 def enable_map_navigation(fig, ax, on_click=None):
 	drag_start = None
@@ -466,6 +468,8 @@ while True:
         #card_name = "Andorre_P2" # DEBUG
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
+        if mode=="D2": # skip every D2
+             ratings(rrsr.RATING_EASY)
         #mode = "P2"
         #mode = "P1"
         try:
