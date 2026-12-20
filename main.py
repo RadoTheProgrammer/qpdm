@@ -470,6 +470,8 @@ while True:
         ratings = deck.rate(card)
         if mode=="D2": # skip every D2
              ratings(rrsr.RATING_EASY)
+             print(f"Skipping {card_name}")
+             continue
         #mode = "P2"
         #mode = "P1"
         try:
