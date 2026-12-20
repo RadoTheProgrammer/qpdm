@@ -79,22 +79,14 @@ def country_at_point(point):
 def order_cards(deck:rrsr.Deck):
     
     with open(ASSET_DIR / "cards_order.txt", "r", encoding="UTF8") as f:
-        order_names = [
+        order = [
             line.strip()
             for line in f
         ]
         
-    order = list(deck.cards.index)
-    positions = list(range(len(order)))
-
-    for pos, label in zip(positions, order_names):
-        order[pos] = label
     print(deck.cards.loc[order[0]])
     deck.cards = deck.cards.loc[order]
-    print(order)
-    print(deck.cards)
-    print(deck.reviewing_now)
-    print(deck.new)
+
 def enable_map_navigation(fig, ax, on_click=None):
 	drag_start = None
 	start_xlim = None
@@ -331,6 +323,15 @@ def play_d1(pays, rate_card):
         rate_card(confirm_rating(rrsr.RATING_GOOD, rate_card))
     else:
         print(f"Incorrect: {pays}")
+        if answer in df.index and pd.notna(df.at[answer, "Drapeau"]):
+            fig, axes = plt.subplots(1, 2, figsize=(10, 5))
+            for country_name, comparison_ax in zip((pays, answer), axes):
+                comparison_ax.imshow(Image.open(flag_image_path(country_name)))
+                comparison_ax.axis("off")
+            fig.subplots_adjust(bottom=0.18, wspace=0.05)
+            fig.text(0.25, 0.04, pays, ha="center")
+            fig.text(0.75, 0.04, answer, ha="center")
+            plt.show()
         rate_card(confirm_rating(rrsr.RATING_AGAIN, rate_card))
 
 
@@ -468,11 +469,7 @@ while True:
         #card_name = "Andorre_P2" # DEBUG
         pays,mode = card_name.split("_")
         ratings = deck.rate(card)
-        if mode=="D2": # skip every D2
-             ratings(rrsr.RATING_EASY)
-             print(f"Skipping {card_name}")
-             continue
-        #mode = "P2"
+        #mode = "D1"
         #mode = "P1"
         try:
             play_mode = MODE_HANDLERS[mode]
